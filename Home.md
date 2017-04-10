@@ -1,3 +1,3 @@
-This wiki is for compilation issues related to SimVascular.
+This wiki is for developers of SimVascular.
 
 [[Windows]]
