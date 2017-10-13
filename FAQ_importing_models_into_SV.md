@@ -51,7 +51,7 @@ These are instructions for creating a SimVascular model from a model segmented i
 
 
 
-Note: Before creating your volume mesh, ensure there are no skewed/very small surface triangles. This will create an “intersecting facets” error in TetGen meshing module. Do this, by right clicking on the model in the Data Manager and selecting “Show/Hide Edges” and inspecting your model. 
+_Note: Before creating your volume mesh, ensure there are no skewed/very small surface triangles. This will create an “intersecting facets” error in TetGen meshing module. Do this, by right clicking on the model in the Data Manager and selecting “Show/Hide Edges” and inspecting your model. _
 
 
 
