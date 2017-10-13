@@ -1,6 +1,6 @@
 # Wiki for SimVascular Users
 
-[[user_FAQ|FAQ]]
+[[FAQ|user_FAQ]]
 
 # Wiki for Developers of SimVascular
 
