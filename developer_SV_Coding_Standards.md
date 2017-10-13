@@ -1,7 +1,7 @@
-SimVascular Coding Standards and Guidelines
-Version: June 6, 2016
+# SimVascular Coding Standards and Guidelines
+_ Version: June 6, 2016 _
 
-Coding Conventions
+## Coding Conventions
 
 Coding in a consistent style eases shared development. All code that is contributed to SimVascular must conform to the following style guidelines.  Exceptions are permissible, following discussion in code review.
 
