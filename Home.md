@@ -1,10 +1,10 @@
 # Wiki for SimVascular Users
 
-[[FAQ]]
+[[user_FAQ]]
 
 # Wiki for Developers of SimVascular
 
-[[System_Requirements]]
+[[developer_System_Requirements]]
 
-[[Windows]]
+[[developer_Windows]]
 
