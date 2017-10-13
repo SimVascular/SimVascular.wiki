@@ -1,10 +1,9 @@
 SimVascular Coding Standards and Guidelines
-Contact: Adam Updegrove, updega2@berkeley.edu
-Doc date: June 6, 2016
+Version: June 6, 2016
 
 Coding Conventions
 
-	Coding in a consistent style eases shared development. All code that is contributed to SimVascular must conform to the following style guidelines.  Exceptions are permissible, following discussion in code review.
+Coding in a consistent style eases shared development. All code that is contributed to SimVascular must conform to the following style guidelines.  Exceptions are permissible, following discussion in code review.
 
 1.	All code that is compiled into SimVascular by default must be compatible with SimVascular’s license.
 
