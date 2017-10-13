@@ -2,7 +2,7 @@
 
 [[FAQ]]
 
-#Information for developers of SimVascular
+# Information for developers of SimVascular
 
 [[System_Requirements]]
 
