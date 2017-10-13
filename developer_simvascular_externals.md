@@ -15,17 +15,18 @@ SimVascular depends directly on 9 major open source libraries:
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 
-Downloading SimVascular’s Externals
+### Downloading SimVascular’s Externals
 
 To download the most basic version of the externals, navigate to the externals, create a build directory, and configure:
 
-cd SimVascularSrc/Externals
-mkdir Build
-cd Build
-ccmake ..
+`cd SimVascularSrc/Externals`
+`mkdir Build`
+`cd Build`
+`ccmake ..`
+
 By default, all externals should be set to be downloaded. To turn on and off certain externals, toggle the SVEXTERNALSENABLE‘External’ variables.
 
-Building SimVascular’s Externals
+### Building SimVascular’s Externals
 
 If using pre-built binaries isn’t working for your system, you may need to build your own externals.
 
