@@ -4,7 +4,7 @@
 
 # Wiki for Developers of SimVascular
 
-[[developer_System_Requirements]]
+[[System Requirements|developer_System_Requirements]]
 
-[[developer_Windows]]
+[[Building On Windows|developer_Windows]]
 
