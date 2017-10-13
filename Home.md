@@ -1,8 +1,8 @@
-# Tips and Tricks for SimVascular Users
+# Wiki for SimVascular Users
 
 [[FAQ]]
 
-# Information for developers of SimVascular
+# Wiki for Developers of SimVascular
 
 [[System_Requirements]]
 
