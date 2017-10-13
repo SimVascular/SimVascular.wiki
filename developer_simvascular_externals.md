@@ -14,3 +14,25 @@ SimVascular depends directly on 9 major open source libraries:
 * Qt
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
+
+Downloading SimVascular’s Externals
+
+To download the most basic version of the externals, navigate to the externals, create a build directory, and configure:
+
+cd SimVascularSrc/Externals
+mkdir Build
+cd Build
+ccmake ..
+By default, all externals should be set to be downloaded. To turn on and off certain externals, toggle the SVEXTERNALSENABLE‘External’ variables.
+
+Building SimVascular’s Externals
+
+If using pre-built binaries isn’t working for your system, you may need to build your own externals.
+
+To do this, toggle off the SVEXTERNALSDOWNLOAD‘External’ variables.
+
+Building of externals has only been tested on the supported platforms, so there may be difficulties that arrise on other platforms
+
+Note that on Mac you will need to obtain MacPorts with additional libraries, while on linux, additional packages will likely have to be installed with the package manager.
+
+The source versions of the externals are available through github and on SimVascular’s server.
