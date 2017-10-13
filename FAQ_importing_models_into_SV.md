@@ -1,10 +1,10 @@
-Importing Models into SimVascular
+# Importing Models into SimVascular
 
 These are instructions for creating a SimVascular model from a model segmented in a framework outside of SimVascular. There are two methods: 
 1.	Importing a general triangulated surface into SimVascular. 
 2.	Importing multiple segmented geometries or vessels and using SimVascular to unite them into a complete model.
 
-Importing a general triangulated surface into SimVascular
+## Importing a general triangulated surface into SimVascular
 
 1.	Use the open source application ParaView to open the model. Use the “Triangulate” filter, and then save as “.stl” or “.vtp”.
 
@@ -27,7 +27,8 @@ Importing a general triangulated surface into SimVascular
 10.	Do a global surface remeshing in the “Global Ops” portion of the SV Modeling module (This really helps improve the quality of the triangulated surface and greatly improves the probability of being able to create a mesh in the SV Meshing module).
 
 11.	Do any other surface modification, face classification, and face naming necessary before taking to the SV Meshing module.
-Importing a series of segmentations or disconnected surfaces into SimVascular
+
+## Importing a series of segmentations or disconnected surfaces into SimVascular
 
 1.	If your segmentations are not in a “.vtp” format, use the open source application ParaView to open the model. Use the “Triangulate” filter, and then save as “.vtp”.
 
