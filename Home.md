@@ -1,8 +1,8 @@
-# Wiki for SimVascular Users
+# Wiki for Users
 
 ### [[FAQ|user_FAQ]]
 
-# Wiki for Developers of SimVascular
+# Wiki for Developers
 
 [[Coding Standards|developer_SV_Coding_Standards]]
 
