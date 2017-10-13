@@ -1,5 +1,5 @@
 # SimVascular Coding Standards and Guidelines
-_ Version: June 6, 2016 _
+_Version: June 6, 2016_
 
 ## Coding Conventions
 
