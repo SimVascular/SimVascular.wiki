@@ -8,4 +8,4 @@ http://www.vascularmodel.com/sandbox/doku.php
 
 Outside of SimVascular, Osirix provides some nice data sets for a nominal fee:
 
-http://www.osirix-viewer.com/resources/ ... e-library/
+http://www.osirix-viewer.com/resources/dicom-image-library/
