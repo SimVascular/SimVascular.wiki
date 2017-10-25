@@ -3,7 +3,7 @@ For the aortic outlet, we will specify a Windkessel RCR boundary condition. Ther
 <figure>
   <img src="http://simvascular.github.io/clinical/coronary/imgs/windkessel.jpg" align=
 "center">
-  <figcaption>Figure 10: RCR Windkessel model</figcaption>
+  <figcaption>RCR Windkessel model</figcaption>
 </figure>
 
 Typically, these parameters are tuned so that the pressures in the resulting simulation match patient-specific physiologic conditions. If patient-specific data is available, then these parameters can be tuned so that the simulation outputs match certain clinical targets. This tuning is, in general, not an easy task. Here we provide some general guidelines for selecting a good starting guess for these parameters, but likely you will have to adjust these parameters iteratively until your simulation adequately matches your patient data.
@@ -22,7 +22,7 @@ To apply an RCR boundary condition in SimVascular, go to the “Inlet and Outlet
 
 <figure>
   <img src="http://simvascular.github.io/clinical/coronary/imgs/rcr_bc.png">
-  <figcaption>Figure 11: Setting RCR outlet boundary conditions</figcaption>
+  <figcaption>Setting RCR outlet boundary conditions</figcaption>
 </figure>
 
 In the case for when you have multiple aortic outlets, we can split the resistances and capacitances according to the rules for a parallel circuit and the area of the corresponding outlet. Typically, we assume that outlets with larger cross sectional area will have less resistance the smaller outlets. With knowledge of the total vascular resistance computed earlier, one can compute the resistance for a given outlet i by the following expression:
