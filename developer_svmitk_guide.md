@@ -12,7 +12,9 @@ The DataManager is a tree of nodes. Each node contains data and may have associa
 
 ![Figure 1: mitk::DataManager as used in SimVascular](https://i.imgur.com/pmIoVHN.jpg)
 
-From the image we can make a few observations. Essentially everything in the SimVascular MITK GUI is stored in a data node. The "folders" in the DataManager are nothing other than a custom folder data type, stored in the DataManager, which store the associated date type as their children, e.g. DataNodes containing svPath objects are stored as children of the DataNode containing the svPathFolder object. 
+From the image we can make a few observations. Essentially everything in the SimVascular MITK GUI is stored in a data node. The "folders" in the DataManager are nothing other than a custom folder data type, stored in the DataManager, which store the associated date type as their children, e.g. DataNodes containing svPath objects are stored as children of the DataNode containing the svPathFolder object.
+
+Furthermore we see that all data that is stored in the DataNodes must inherit from the mitk::BaseData class. This is required because the DataNodes and DataManager expect all data to provide the same interface as mitk::BaseData objects. It additionally allows the DataManager to work with data without needing to know exactly what type that data is. 
 
 ## Setting up user interaction with Interactors
 
