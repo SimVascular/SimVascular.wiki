@@ -16,6 +16,10 @@ From the image we can make a few observations. Essentially everything in the Sim
 
 Furthermore we see that all data that is stored in the DataNodes must inherit from the mitk::BaseData class. This is required because the DataNodes and DataManager expect all data to provide the same interface as mitk::BaseData objects. It additionally allows the DataManager to work with data without needing to know exactly what type that data is. 
 
+### Acessing data from the DataManager
+
+### Creating a custom data type
+
 ## Setting up user interaction with Interactors
 
 ## Displaying data with Renderers and Mappers
