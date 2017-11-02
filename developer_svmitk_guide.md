@@ -22,6 +22,10 @@ There are two steps required to access data in the DataStorage:
 1. Query the the DataStorage object for the DataNode that contains the relevant data
 2. Extract the data from the retrieved DataNode using casting
 
+#### Querying the DataStorage
+
+#### Getting data out of a DataNode
+
 ### Creating a custom data type
 
 ## Setting up user interaction with Interactors
