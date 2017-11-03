@@ -26,10 +26,9 @@ There are three steps required to access data in the DataStorage:
 #### Retrieving the DataStorage object
 Classes that inherit from QmitkFunctionality will inherit a protected member function 
 
-`static mitk::DataStorage::Pointer getDataStorage()`
-
-
-
+```C++
+static mitk::DataStorage::Pointer getDataStorage()
+```
 #### Querying the DataStorage for a DataNode
 
 The main units of storage in the DataStorage are DataNodes. DataNodes are objects that can store instances of mitk::BaseData objects. DataNodes additionally have a number of properties, such as a name, data type they store etc. We can retrieve DataNodes via the DataStorage by specifying the properties we are looking for.
