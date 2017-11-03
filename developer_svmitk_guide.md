@@ -17,7 +17,7 @@ From the image we can make a few observations. Essentially everything in the Sim
 
 Furthermore we see that all data that is stored in the DataNodes must inherit from the mitk::BaseData class. This is required because the DataNodes and DataStorage expect all data to provide the same interface as mitk::BaseData objects. It additionally allows the DataStorage to work with data without needing to know exactly what type that data is. 
 
-### Acessing data from the DataStorage
+### Accessing data from the DataStorage
 
 There are three steps required to access data in the DataStorage:
 1. The class that needs access to the DataStorage must inherit from QmitkFunctionality class, or must be passed a pointer to the DataStorage object from another object instance that has access to it, e.g. via a setDataStorage method.
