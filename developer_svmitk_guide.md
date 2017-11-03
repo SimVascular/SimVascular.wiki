@@ -41,6 +41,11 @@ We may also make more complicated queries using predicates. For example if we wa
   mitk::NodePredicateDataType::Pointer TypeCondition = mitk::NodePredicateDataType::New("dataType");
 
   mitk::DataStorage::SetOfObjects::ConstPointer rs=GetDataStorage()->GetSubset(TypeCondition);
+
+  for (int i = 0; i < rs->size(); i++){
+    mitk::DataNode::Pointer Node=rs->GetElement(i);
+    //do stuff with DataNodes
+  }
 ```
 
 #### Getting data out of a DataNode
