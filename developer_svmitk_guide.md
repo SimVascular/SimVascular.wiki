@@ -24,17 +24,16 @@ There are three steps required to access data in the DataStorage:
 3. Extract the data from the retrieved DataNode using casting
 
 #### Retrieving the DataStorage object
-Classes that inherit from QmitkFunctionality will inherit a protected member function 
+Classes that inherit from QmitkFunctionality will inherit a protected member function `static mitk::DataStorage::Pointer getDataStorage()`
 
-```C++
-static mitk::DataStorage::Pointer getDataStorage()
-```
 #### Querying the DataStorage for a DataNode
 
 The main units of storage in the DataStorage are DataNodes. DataNodes are objects that can store instances of mitk::BaseData objects. DataNodes additionally have a number of properties, such as a name, data type they store etc. We can retrieve DataNodes via the DataStorage by specifying the properties we are looking for.
 
 For example, if we know that there is a DataNode with a particular name, we can search for it by name:
-`mitk::DataNode * node = GetDataStorage()->GetNamedNode(name);`
+```C++
+mitk::DataNode * node = GetDataStorage()->GetNamedNode(name);
+```
 The DataStorage will then query the tree of DataNodes until it finds one with the specified name.
 
 We may also make more complicated queries using predicates. For example if we want to query all nodes that contain a particular data type, we create a mitk::NodePredicateDataType object and pass this to the DataStorage:
