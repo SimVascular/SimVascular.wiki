@@ -24,7 +24,11 @@ There are three steps required to access data in the DataStorage:
 3. Extract the data from the retrieved DataNode using casting
 
 #### Retrieving the DataStorage object
-Classes that inherit from QmitkFunctionality will inherit a protected member function `static mitk::DataStorage::Pointer getDataStorage()`
+Classes that inherit from QmitkFunctionality will inherit a protected member function 
+
+`static mitk::DataStorage::Pointer getDataStorage()`
+
+
 
 #### Querying the DataStorage for a DataNode
 
