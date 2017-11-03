@@ -18,11 +18,17 @@ Furthermore we see that all data that is stored in the DataNodes must inherit fr
 
 ### Acessing data from the DataStorage
 
-There are two steps required to access data in the DataStorage:
-1. Query the the DataStorage object for the DataNode that contains the relevant data
-2. Extract the data from the retrieved DataNode using casting
+There are three steps required to access data in the DataStorage:
+1. The class that needs access to the DataStorage must inherit from QmitkFunctionality class, or must be passed a pointer to the DataStorage object from another object instance that has access to it, e.g. via a setDataStorage method.
+2. Query the the DataStorage object for the DataNode that contains the relevant data
+3. Extract the data from the retrieved DataNode using casting
 
-#### Querying the DataStorage
+#### Retrieving the DataStorage object
+Classes that inherit from QmitkFunctionality will inherit a protected member function `static mitk::DataStorage::Pointer getDataStorage()`
+
+#### Querying the DataStorage for a DataNode
+
+The main units of storage in the DataStorage are DataNodes. DataNodes are objects that can store instances of mitk::BaseData objects.
 
 #### Getting data out of a DataNode
 
