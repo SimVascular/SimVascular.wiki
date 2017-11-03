@@ -5,6 +5,7 @@
 ## Working with the DataStorage and custom Data Types
 
 Storing and accessing data in the MITK interface is done through the DataStorage. The DataStorage is a globally accessible data structure, the contents of which are generally shown in the left hand column of the SimVascular GUI. When writing code for the SimVascular MITK GUI it is important to understand how to work with the DataStorage object.
+In addition to this wiki you can view more about the DataStorage [here](http://mitk.org/images/6/6e/Documentation%24MITK-DataManagement-bvm09.pdf) and [here](http://docs.mitk.org/2016.03/DataManagementPage.html)
 
 ### What is the DataStorage
 
