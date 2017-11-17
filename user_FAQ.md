@@ -6,3 +6,5 @@ This page contains some of the most frequently asked questions for SimVascular.
 
 ### [[Where can I find free image data, paths, segmentations, or models to experiment with? | user_FAQ_free_experiment_data]] ?
 
+### [[How do I calculate the surface area of my inlets and outlets? | user_FAQ_calculate_cap_area]] ?
+
