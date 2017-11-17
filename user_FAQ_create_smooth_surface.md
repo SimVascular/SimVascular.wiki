@@ -14,12 +14,14 @@ After remeshing, and sometimes just in general, there are a large number of poin
 
 In the SV Modeling Tab, go to "Local Ops"->"Decimation". The "Target Rate" specifies what percentage of the number of surface elements to remove. If there are 100 elements on the surface, and a target rate of .25 is given, 25 elements will be removed. 
 
-## Local Constrained Smoothing
+## Local Smoothing
 
 Smoothing algorithms move points on the surface in an attempt to decrease sharp curvatures of the surface. The most basic smoothing technique is a laplacian smoothing where each point on the surface gets moved to the average of all the points that it is connected to via an edge. Though this works well in smoothing the surface, this also results in what as known as mesh shrinkage. In order to counteract the mesh shrinkage, a custom constrained smoothing algorithm helps to retain the original volume of the surface while still decreasing sharp curvatures of the surface. We still want to retain the sharp edge at the inlets and outlets for boundary condition application though, so the smoothing algorithm is also usually performed locally.
 
 In the SV Modeling Tab, go to "Local Ops"->"Cstr. Smoothing". On the first iteration of the constrained smoothing, a laplacian smoothing is performed, and then for all subsequent iterations, a new position for the nodes is given through an optimization between the original node locations and the smoothed node locations. Thus, more than one iteration is necessary for this algorithm is to work well. The constraint factor tells the algorithm whether to weight the original node locations more or the smoothed node locations. 1.0 will push it more towards the original surface. Three to four iterations works well with a 0.2 constraint factor. 
 
-## Local Loop Subdivision
+## Local Subdivision
+
+Subdivision gives the ability to smooth a surface by increasing the number of nodes and elements on the surface. Linear subdivision does little in the way of actually smoothing because it just adds points to the current element's planes; however, loop subdivision <a href="https://graphics.stanford.edu/~mdfisher/subdivision.html">loop subdivision</a> follows a set of rules that tend to smooth the geometry. Though this works well, the complexity of the surface increases quickly.
 
 ## Order of Operations
