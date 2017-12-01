@@ -14,3 +14,5 @@ This page contains some of the most frequently asked questions for SimVascular.
 
 ### [[How can I import my model created in SV into SolidWorks or another CAD package? | user_FAQ_exporting_CAD_surface]] ?
 
+### [[Can I model turbulence in SimVascular? | user_FAQ_modeling_turbulence]] ?
+
