@@ -8,6 +8,7 @@ This page contains some of the most frequently asked questions for SimVascular.
 
 ### [[How do I calculate the surface area of my inlets and outlets? | user_FAQ_calculate_cap_area]] ?
 
-
 ### [[How do I create a smooth polydata model to take to the SV Meshing Module? | user_FAQ_create_smooth_surface]] ?
+
+### [[I don't see my model when I import it into SimVascular? | user_FAQ_loaded_model_missing]] ?
 
