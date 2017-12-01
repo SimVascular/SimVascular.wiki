@@ -12,5 +12,5 @@ This page contains some of the most frequently asked questions for SimVascular.
 
 ### [[I don't see my model when I import it into SimVascular? | user_FAQ_loaded_model_missing]] ?
 
-### [[How can I import my model creating in SV into SolidWorks or another CAD package? | user_FAQ_exporting_CAD_surface]] ?
+### [[How can I import my model created in SV into SolidWorks or another CAD package? | user_FAQ_exporting_CAD_surface]] ?
 
