@@ -22,6 +22,24 @@ In the SV Modeling Tab, go to "Local Ops"->"Cstr. Smoothing". On the first itera
 
 ## Local Subdivision
 
-Subdivision gives the ability to smooth a surface by increasing the number of nodes and elements on the surface. Linear subdivision does little in the way of actually smoothing because it just adds points to the current element's planes; however, loop subdivision <a href="https://graphics.stanford.edu/~mdfisher/subdivision.html">loop subdivision</a> follows a set of rules that tend to smooth the geometry. Though this works well, the complexity of the surface increases quickly.
+Subdivision gives the ability to smooth a surface by increasing the number of nodes and elements on the surface. Linear subdivision does little in the way of actually smoothing because it just adds points to the current element's planes; however, <a href="https://graphics.stanford.edu/~mdfisher/subdivision.html">loop subdivision</a> follows a set of rules that tend to smooth the geometry. Though this works well, the complexity of the surface increases quickly.
+
+In the SV Modeling Tab, go to "Local Ops"->"Loop Subdivision". Choose one iteration and run the subdivision algorithm.To visualize the elements of the surface, right click on the model in the SV Data Manager and select "Show/Hide Edges". When you run a subdivision algorithm, you will see the number of elements increase drastically. 
 
 ## Order of Operations
+
+Past on past experience, the follow set of operations tend to provide a smooth resulting surface. Feel free to add in additional operations, switch around the order of operations, but start with this to get an understanding for the operations.
+
+1. Global Surface Remeshing (use estimated mesh edge size for first attempt, refine or coarsen if needed)
+
+2. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface)
+
+3. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor)
+
+4. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface)
+
+5. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor)
+
+6. Local Surface Loop Subdivision (select all walls, 1 or 2 iterations)
+
+7. Global Surface Remeshing (use same mesh edge size as in step 1)
