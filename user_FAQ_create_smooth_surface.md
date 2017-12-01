@@ -28,18 +28,18 @@ In the SV Modeling Tab, go to "Local Ops"->"Loop Subdivision". Choose one iterat
 
 ## Order of Operations
 
-Past on past experience, the follow set of operations tend to provide a smooth resulting surface. Feel free to add in additional operations, switch around the order of operations, but start with this to get an understanding for the operations.
+Based on past experience, the follow set of operations tend to provide a smooth resulting surface. Feel free to add in additional operations, switch around the order of operations, but start with this to get an understanding for the operations.
 
-1. Global Surface Remeshing (use estimated mesh edge size for first attempt, refine or coarsen if needed)
+1. Global Surface Remeshing (use estimated mesh edge size for first attempt, refine or coarsen if needed).
 
-2. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface)
+2. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface).
 
-3. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor)
+3. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor).
 
-4. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface)
+4. Local Surface Decimation (select all walls, 0.05 to 0.25 target rate depending on how complex the surface).
 
-5. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor)
+5. Local Surface Constrained Smoothing (select all walls, 3 to 4 iterations with 0.2 constrain factor).
 
-6. Local Surface Loop Subdivision (select all walls, 1 or 2 iterations)
+6. Local Surface Loop Subdivision (select all walls, 1 or 2 iterations).
 
-7. Global Surface Remeshing (use same mesh edge size as in step 1)
+7. Global Surface Remeshing (use same mesh edge size as in step 1).
