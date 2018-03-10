@@ -1,6 +1,6 @@
 # SimVascular’s Externals
 
-SimVascular depends directly on 11 major open source libraries:
+A complete build of SimVascular requires depends directly on 11 major open source libraries:
 
 * [[Tcl/Tk|https://www.tcl.tk]]
 * [[Python|https://www.python.org]]
@@ -14,6 +14,13 @@ SimVascular depends directly on 11 major open source libraries:
 * [[Qt|https://www.qt.io]]
 * [[Tensorflow|http://www.tensorflow.org]]
 * [[hdf5|https://www.hdfgroup.org]]
+
+svSolver requires VTK and at least one MPI implementation:
+
+* [[VTK|http://www.vtk.org]]
+* [[openmpi|www.openmpi.org]]
+* [[mpich2|www.mpich2.org]]
+* [[msmpi|https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx]]  (Windows only)
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 
