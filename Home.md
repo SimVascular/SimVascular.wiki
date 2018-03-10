@@ -12,3 +12,4 @@
 
 [[SimVascular-MITK Guide|developer_svmitk_guide]]
 
+[[External Open Source Packages||developer_svexternals]]
