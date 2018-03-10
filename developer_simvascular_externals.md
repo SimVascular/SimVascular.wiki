@@ -11,7 +11,7 @@ SimVascular depends directly on 9 major open source libraries:
 * [[MMG|https://www.mmgtools.org]]
 * [[OpenCASCADE|https://www.opencascade.com]]
 * [[MITK|http://mitk.org/wiki/MITK]]
-* Qt
+* [[Qt|https://www.qt.io]]
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 
