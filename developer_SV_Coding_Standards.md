@@ -9,22 +9,21 @@ Coding in a consistent style eases shared development. All code that is contribu
 
 2.	Copyright notices should appear at the top of header and implementation files.
 
-------------------- OLD, needs to be adjusted for new SV ---------------------------
-
-3.	All new module files should follow the following format : 
+3.	All new module files should follow the following format :
+ 
 Derived module classes: cvNewnameModelname.h, cvNewnameModelname.cxx
+
  (i.e. for Parasolid, which is derived from the Solid Model module, cvParasolidSolidModel)
 
 Module init files: cv_newname_modulename_init.h, cv_newname_modulename_init.cxx
+
 (i.e. for Parasolid, it is cv_parasolid_solidmodel_init
               Module utility files: cv_newname_modulename_utils.h
               cv_newname_modulename_init.cxx
               (i.e. for Parasolid, it is cv_parasolid_solidmodel_utils
-
 4.	New additional modules and derived modules should be placed according to this:
 New modules: A new directory with the category should be placed under source. Then a sub directory should be created underneath the category for the abstract base class (i.e . Source->Model->SolidModel)
 New derived module classes:  A new directory underneath the category should be created for the derived class implementation (i.e. Source->Model->PolyDataSolidModel).
------------------------------------------------------------------------------------------------------
 5.	Only one public class per class header file. Internal helper classes may be forward declared in header files, but can then only be defined in implementation files, ie using the PIMPL idiom.
 Rationale: helpful when searching the code and limits header inclusion bloat that slows compilation time.
 6.	Class names and file names must match, class names must be unique.
