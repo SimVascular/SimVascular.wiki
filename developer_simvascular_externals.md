@@ -30,6 +30,8 @@ svSolver requires VTK and at least one MPI implementation:
 * [[mpich|https://www.mpich.org/]]
 * [[msmpi|https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx]]  (Windows only)
 
+For current version numbers of the external open source packages, click [[here|developer_svexternals_versions]].
+
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 
 ### Downloading SimVascular’s Externals
