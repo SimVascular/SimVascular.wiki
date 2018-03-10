@@ -31,7 +31,11 @@ Release notes:
 * tcltk 8.6.4
 * vtk 6.2.0
 
-Notes: 
+Release notes:
+
+1.  Qt is provided via binaries from [[The Qt Company|https://www.qt.io/]] for Windows.
+2.  Swig is provided via apt-get or binary (Windows).
+
 # 2018.02
 
 * freetype 2.6.3
