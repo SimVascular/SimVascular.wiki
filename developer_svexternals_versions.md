@@ -1,40 +1,23 @@
 Releases of SimVascular Externals are done less frequently than SimVascular.  Each major release of the externals (YEAR.MO) reflects changes in the required libraries.
 
-# 2017.01
+# 2018.03
 
 * freetype 2.6.3
-* gdcm 2.6.1
-* itk 4.7.1
-* mitk 2016.03
-* mmg 5.1.0
-* opencascade 7.0.0
-* python 2.7.13
-* qt 5.4.2
-* tcltk 8.6.4
-* vtk 6.2.0
+* gdcm 2.6.3
+* hdf5 1.10.1
+* itk 4.12.2
+* mitk 2018.02
+* mmg 5.3.9
+* opencascade 7.2.0
+* python 3.5.2
+* qt 5.6.3
+* swig 3.0.12
+* tcltk 8.6.8
+* vtk 8.0.0
 
-Release notes:
-
-1.  Qt is provided via binaries from [[The Qt Company|https://www.qt.io/]].
-2.  Swig is provided via apt-get or binary (Windows).
-
-# 2018.01
-
-* freetype 2.6.3
-* gdcm 2.6.1
-* itk 4.7.1
-* mitk 2016.03
-* mmg 5.1.0
-* opencascade 7.0.0
-* python 2.7.13
-* qt 5.4.2
-* tcltk 8.6.4
-* vtk 6.2.0
-
-Release notes:
-
-1.  Qt is provided via binaries from [[The Qt Company|https://www.qt.io/]] for Windows.
-2.  Swig is provided via apt-get or binary (Windows).
+Release Notes:
+1.  On Windows, we currently use binary releases of Qt and swig.
+2.  tensorflow is not currently built within simvascular externals.
 
 # 2018.02
 
@@ -55,21 +38,40 @@ Release Notes:
 1.  On Windows, we currently use binary releases of Qt and swig.
 2.  tensorflow is not currently built within simvascular externals.
 
-# 2018.03
+# 2018.01
 
 * freetype 2.6.3
-* gdcm 2.6.3
-* hdf5 1.10.1
-* itk 4.12.2
-* mitk 2018.02
-* mmg 5.3.9
-* opencascade 7.2.0
-* python 3.5.2
-* qt 5.6.3
-* swig 3.0.12
-* tcltk 8.6.8
-* vtk 8.0.0
+* gdcm 2.6.1
+* itk 4.7.1
+* mitk 2016.03
+* mmg 5.1.0
+* opencascade 7.0.0
+* python 2.7.13
+* qt 5.4.2
+* tcltk 8.6.4
+* vtk 6.2.0
 
-Release Notes:
-1.  On Windows, we currently use binary releases of Qt and swig.
-2.  tensorflow is not currently built within simvascular externals.
+Release notes:
+
+1.  Qt is provided via binaries from [[The Qt Company|https://www.qt.io/]] for Windows.
+2.  Swig is provided via apt-get or binary (Windows).
+
+# 2017.01
+
+* freetype 2.6.3
+* gdcm 2.6.1
+* itk 4.7.1
+* mitk 2016.03
+* mmg 5.1.0
+* opencascade 7.0.0
+* python 2.7.13
+* qt 5.4.2
+* tcltk 8.6.4
+* vtk 6.2.0
+
+Release notes:
+
+1.  Qt is provided via binaries from [[The Qt Company|https://www.qt.io/]].
+2.  Swig is provided via apt-get or binary (Windows).
+
+
