@@ -12,7 +12,7 @@ Note: Windows 7 is not officially supported but the code can likely be compiled 
 Current build: MSVC 2013 SP 5
 Experimental code: MSVC 2015 SP 3
 
-# Mac Operating Systems
+# Mac Operating System
 
 The following versions of MacOS are currently supported:
 
@@ -21,7 +21,7 @@ The following versions of MacOS are currently supported:
 * MacOS 10.12
 * MacOS 10.13
 
-# Linux Operating Systems
+# Linux Operating System
 
 ## Versions
 
