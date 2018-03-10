@@ -5,7 +5,7 @@ _Version: June 6, 2016_
 
 Coding in a consistent style eases shared development. All code that is contributed to SimVascular must conform to the following style guidelines.  Exceptions are permissible, following discussion in code review.
 
-1.	All code that is compiled into SimVascular by default must be compatible with SimVascular’s license.
+1. All code that is compiled into SimVascular by default must be compatible with SimVascular’s license.
 
 2.	Copyright notices should appear at the top of header and implementation files.
 
