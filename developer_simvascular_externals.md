@@ -1,19 +1,27 @@
 # SimVascular’s Externals
 
-A complete build of SimVascular requires depends directly on 11 major open source libraries:
+A complete build of the latest version of SimVascular requires depends directly on 11 open source libraries:
 
+Mandatory requirements:
+* [[VTK|http://www.vtk.org]]
 * [[Tcl/Tk|https://www.tcl.tk]]
+
+Standard major requirements:
+* [[ITK|https://itk.org]]
+* [[MITK|http://mitk.org/wiki/MITK]]
+* [[OpenCASCADE|https://www.opencascade.com]]
+* [[Qt|https://www.qt.io]]
+* [[MMG|https://www.mmgtools.org]]
 * [[Python|https://www.python.org]]
+
+Standard additional libraries:
 * [[FreeType|https://www.freetype.org]]
 * [[GDCM|http://gdcm.sourceforge.net/wiki/index.php/Main_Page]]
-* [[ITK|https://itk.org]]
-* [[VTK|http://www.vtk.org]]
-* [[MMG|https://www.mmgtools.org]]
-* [[OpenCASCADE|https://www.opencascade.com]]
-* [[MITK|http://mitk.org/wiki/MITK]]
-* [[Qt|https://www.qt.io]]
-* [[Tensorflow|http://www.tensorflow.org]]
 * [[hdf5|https://www.hdfgroup.org]]
+
+Optional requirements include:
+
+* [[Tensorflow|http://www.tensorflow.org]]
 
 svSolver requires VTK and at least one MPI implementation:
 
