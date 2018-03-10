@@ -20,3 +20,14 @@ MacOS 10.10
 MacOS 10.11
 MacOS 10.12
 MacOS 10.13
+
+# Linux Operating Systems
+
+# Versions
+
+ubuntu 14.04
+ubuntu 16.04: not officially supported.
+centos 6: not officially supported.
+centos 7: not officially supported.
+
+
