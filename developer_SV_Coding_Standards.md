@@ -11,16 +11,16 @@ Coding in a consistent style eases shared development. All code that is contribu
 
 3. All new module files should follow the following format:
  
-Derived module classes: cvNewnameModelname.h, cvNewnameModelname.cxx
-
- (i.e. for Parasolid, which is derived from the Solid Model module, cvParasolidSolidModel)
-
-Module init files: cv_newname_modulename_init.h, cv_newname_modulename_init.cxx
-
-(i.e. for Parasolid, it is cv_parasolid_solidmodel_init
-              Module utility files: cv_newname_modulename_utils.h
-              cv_newname_modulename_init.cxx
-              (i.e. for Parasolid, it is cv_parasolid_solidmodel_utils
+> Derived module classes: cvNewnameModelname.h, cvNewnameModelname.cxx
+>
+>  (i.e. for Parasolid, which is derived from the Solid Model module, cvParasolidSolidModel)
+>
+> Module init files: cv_newname_modulename_init.h, cv_newname_modulename_init.cxx
+> 
+> (i.e. for Parasolid, it is cv_parasolid_solidmodel_init
+>              Module utility files: cv_newname_modulename_utils.h
+>              cv_newname_modulename_init.cxx
+>              (i.e. for Parasolid, it is cv_parasolid_solidmodel_utils
 
 4. New additional modules and derived modules should be placed according to this:
 New modules: A new directory with the category should be placed under source. Then a sub directory should be created underneath the category for the abstract base class (i.e . Source->Model->SolidModel)
