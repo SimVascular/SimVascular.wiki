@@ -16,18 +16,18 @@ Experimental code: MSVC 2015 SP 3
 
 The following versions of MacOS are currently supported:
 
-MacOS 10.10
-MacOS 10.11
-MacOS 10.12
-MacOS 10.13
+* MacOS 10.10
+* MacOS 10.11
+* MacOS 10.12
+* MacOS 10.13
 
 # Linux Operating Systems
 
-# Versions
+## Versions
 
-ubuntu 14.04
-ubuntu 16.04: not officially supported.
-centos 6: not officially supported.
-centos 7: not officially supported.
+* ubuntu 14.04: fully supported.
+* ubuntu 16.04: not officially supported.
+* centos 6: not officially supported.
+* centos 7: not officially supported.
 
 
