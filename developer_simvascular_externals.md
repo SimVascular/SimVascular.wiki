@@ -1,6 +1,6 @@
 # SimVascular’s Externals
 
-SimVascular depends directly on 9 major open source libraries:
+SimVascular depends directly on 11 major open source libraries:
 
 * [[Tcl/Tk|https://www.tcl.tk]]
 * [[Python|https://www.python.org]]
@@ -12,6 +12,8 @@ SimVascular depends directly on 9 major open source libraries:
 * [[OpenCASCADE|https://www.opencascade.com]]
 * [[MITK|http://mitk.org/wiki/MITK]]
 * [[Qt|https://www.qt.io]]
+* [[Tensorflow|http://www.tensorflow.org]]
+* [[hdf5|https://www.hdfgroup.org]]
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 
