@@ -14,6 +14,8 @@ Note: Windows 7 is not officially supported but the code can likely be compiled 
 
 # Mac Operating System
 
+## Versions
+
 The following versions of MacOS are currently supported:
 
 * MacOS 10.10
