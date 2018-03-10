@@ -36,7 +36,7 @@ Release Notes:
 
 Release Notes:
 1.  On Windows, we currently use binary releases of Qt and swig.
-2.  tensorflow is not currently built within simvascular externals.
+2.  tensorflow 1.3 and Jupyter 4.3.0 are not currently built within simvascular externals.
 
 # 2018.01
 
