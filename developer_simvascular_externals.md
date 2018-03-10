@@ -18,8 +18,8 @@ A complete build of SimVascular requires depends directly on 11 major open sourc
 svSolver requires VTK and at least one MPI implementation:
 
 * [[VTK|http://www.vtk.org]]
-* [[openmpi|www.openmpi.org]]
-* [[mpich2|www.mpich2.org]]
+* [[openmpi|https://www.open-mpi.org//]]
+* [[mpich|https://www.mpich.org/]]
 * [[msmpi|https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx]]  (Windows only)
 
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
