@@ -9,8 +9,8 @@ Windows 10 only.
 Note: Windows 7 is not officially supported but the code can likely be compiled on this platform.
 
 ## Compilers
-Current build: MSVC 2013 SP 5
-Experimental code: MSVC 2015 SP 3
+* MSVC 2013 SP 5 (externals 2017.01, 2018.01)
+* MSVC 2015 SP 3 (externals 2018.02+)
 
 # Mac Operating System
 
