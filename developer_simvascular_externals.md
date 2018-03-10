@@ -1,6 +1,6 @@
 # SimVascular’s Externals
 
-A complete build of the latest version of SimVascular requires depends directly on over ten open source libraries.  Note that many of the open source packages include additional external open source packages and may require platform dependent system libraries.  This is generally transparent to the developer with the exception that exact version numbers of packages may be required for compatibility.  SimVascular has mandatory requirements, standard major requirements, and standard additional libraries as listed below.  For exact version numbers, see the source code or [[here|developer_svexternals_versions]].
+A complete build of the latest version of SimVascular requires over ten external open source libraries.  Note that many of the open source packages include additional external open source packages and may require platform dependent system libraries.  This is generally transparent to the developer with the exception that exact version numbers of packages may be required for compatibility.  SimVascular has mandatory requirements, standard major requirements, and standard additional libraries as listed below.  For exact version numbers, see the source code or [[here|developer_svexternals_versions]].
 
 Mandatory requirements:
 * [[VTK|http://www.vtk.org]]
