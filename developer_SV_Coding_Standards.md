@@ -21,6 +21,7 @@ Module init files: cv_newname_modulename_init.h, cv_newname_modulename_init.cxx
               Module utility files: cv_newname_modulename_utils.h
               cv_newname_modulename_init.cxx
               (i.e. for Parasolid, it is cv_parasolid_solidmodel_utils
+
 4. New additional modules and derived modules should be placed according to this:
 New modules: A new directory with the category should be placed under source. Then a sub directory should be created underneath the category for the abstract base class (i.e . Source->Model->SolidModel)
 New derived module classes:  A new directory underneath the category should be created for the derived class implementation (i.e. Source->Model->PolyDataSolidModel).
