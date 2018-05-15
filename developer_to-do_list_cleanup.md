@@ -37,6 +37,9 @@ Application/SimVascular_Init.cxx: remove refs to static sv tcl link libs
 
 Application/main.cxx: need to move mitk class stuff out, basically clean up
 
+sv/Geometry/sv_geom_init.cxx: we have a LOT of functions here, maybe group logically into a couple of
+                              init files (still with one main _Init call for the gui)
+
 -------
 Plugins
 -------
