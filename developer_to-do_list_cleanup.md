@@ -28,6 +28,8 @@ Rename in vtkSV to include vtkSV in filename:
   ./Modules/Parameterization/svGCell.h
   ./Modules/Parameterization/svGraph.h
 
+Application/: split this code into "sv2/Application" and "sv4gui/Application" and make main.cxx very basic.
+
 Application/svMainWindow.h: move to sv4gui directory
 Application/svMainWindow.cxx: move to sv4gui directory
 
