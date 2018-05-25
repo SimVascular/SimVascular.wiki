@@ -7,8 +7,6 @@ General: all classes need to be renamed from cvFoo -> sv::Foo
 General: All c-style functions should be static members of parent C++ classes
          so we can get useful documentation in doxygen
 
-Source/TclCleanUpHelpers: delete once code is completely renamed
-
 Include/sv_VTK.h: Eliminate
 
    Replace this header with explicit inclusion of required vtk headers
