@@ -39,7 +39,9 @@ Prerequisites for Centos 7 include an updated compiler.  Run the following scrip
 
 The following should probably be added to your ~/.bashrc:
 
-`scl enable devtoolset-6 bash`
+`% scl enable devtoolset-6 bash`
+
+`% scl enable rh-git29 bash`
 
 Download the centos7 .tar.gz installer, and then:
 
