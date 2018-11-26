@@ -33,18 +33,18 @@ This version of linux is not supported.
 ### Redhat 7 / CentOS 7
 Download the centos7 .tar.gz installer, and then:
 
-% su root
+`% su root`
 
-% cd /usr/local
+`% cd /usr/local`
 
-% make package
+`% make package`
 
-% tar xzvf SimVascular-centos7-x64.Nov.25-2018.tar.gz
+`% tar xzvf SimVascular-centos7-x64.Nov.25-2018.tar.gz`
 
-% /usr/local/package/simvascular/2018-11-25/post-install.sh
+`% /usr/local/package/simvascular/2018-11-25/post-install.sh`
 
 Then you can launch SimVascular from the command line in any directory by typing:
 
-% simvascular
+`% simvascular`
 
 
