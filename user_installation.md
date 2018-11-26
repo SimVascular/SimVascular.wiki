@@ -31,7 +31,14 @@ No system updates should be required.
 This version of linux is not supported.
 
 ### Redhat 7 / CentOS 7
-Redhat 7 releases are considered alpha with very limited testing.  Download the centos7 .tar.gz installer, and then:
+Redhat 7 releases are considered alpha with very limited testing.  
+
+Prerequisites for Centos 7 include an updated compiler.  Run the following script:
+
+[centos-7-prep.sh](https://github.com/SimVascular/SimVascular/blob/master/Externals/Prep/2018.05/centos-7-prep.sh)
+
+
+Download the centos7 .tar.gz installer, and then:
 
 `% su root`
 
