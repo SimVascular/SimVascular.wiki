@@ -15,9 +15,6 @@ Only Windows 10 64-bit is supported.
 SimVascular is compiled on MacOS 10.11 and should be compatible with newer versions of MacOS.
 
 ## Linux
-### Redhat 6/7
-The installer currently does not support installation on Redhat/Centos.
-
 ### Ubuntu 14.04
 SimVascular requires a newer version of GLIBCXX than shipped with Ubuntu 14. The easiest way to install the runtime is to install the gcc-4.9 compiler on your system:
 
@@ -29,5 +26,25 @@ SimVascular requires a newer version of GLIBCXX than shipped with Ubuntu 14. The
 
 ### Ubuntu 16.04 & 18.04
 No system updates should be required.
+
+### Redhat 6 / CentOS 6
+This version of linux is not supported.
+
+### Redhat 7 / CentOS 7
+Download the centos7 .tar.gz installer, and then:
+
+% su root
+
+% cd /usr/local
+
+% make package
+
+% tar xzvf SimVascular-centos7-x64.Nov.25-2018.tar.gz
+
+% /usr/local/package/simvascular/2018-11-25/post-install.sh
+
+Then you can launch SimVascular from the command line in any directory by typing:
+
+% simvascular
 
 
