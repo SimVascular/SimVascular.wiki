@@ -4,6 +4,16 @@ The installers are on simtk.org.  You need to register (free) at simtk.org and t
 [Download Link](https://simtk.org/frs/index.php?group_id=188)
 
 # Platform Specific Issues
+
+## Windows
+
+Only Windows 10 is supported.
+
+## MacOS
+
+### MacOS 10.11+
+SimVascular is compiled on MacOS 10.11 and should be compatible with newer versions of MacOS.
+
 ## Linux
 ### Redhat 6/7
 The installer currently does not support installation on Redhat/Centos.
