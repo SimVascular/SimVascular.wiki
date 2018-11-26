@@ -37,6 +37,9 @@ Prerequisites for Centos 7 include an updated compiler.  Run the following scrip
 
 [centos-7-prep.sh](https://github.com/SimVascular/SimVascular/blob/master/Externals/Prep/2018.05/centos-7-prep.sh)
 
+The following should probably be added to your ~/.bashrc:
+
+`scl enable devtoolset-6 bash`
 
 Download the centos7 .tar.gz installer, and then:
 
