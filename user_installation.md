@@ -7,7 +7,7 @@ The installers are on simtk.org.  You need to register (free) at simtk.org and t
 
 ## Windows
 
-Only Windows 10 is supported.
+Only Windows 10 64-bit is supported.
 
 ## MacOS
 
