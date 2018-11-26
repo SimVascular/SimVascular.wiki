@@ -1,6 +1,6 @@
 # Wiki for Users
-
-### [[FAQ|user_FAQ]]
+[[Installing SimVascular|user_installation]]
+[[FAQ|user_FAQ]]
 
 # Wiki for Developers
 
