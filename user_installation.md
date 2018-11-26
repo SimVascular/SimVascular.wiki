@@ -37,7 +37,7 @@ Redhat 7 releases are considered alpha with very limited testing.  Download the 
 
 `% cd /usr/local`
 
-`% make package`
+`% mkdir package`
 
 `% tar xzvf SimVascular-centos7-x64.Nov.25-2018.tar.gz`
 
