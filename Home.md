@@ -9,10 +9,10 @@
 
 [[Building On SimVascular|developer_building_simvascular]]
 
+[[External Open Source Package Requirements|developer_simvascular_externals]]
+
 [[Coding Standards|developer_SV_Coding_Standards]]
 
 [[SimVascular-MITK Guide|developer_svmitk_guide]]
-
-[[External Open Source Package Requirements|developer_simvascular_externals]]
 
 [[Clean Up To-Do List|developer_to do_list_cleanup]]
