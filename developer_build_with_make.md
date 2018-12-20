@@ -2,6 +2,6 @@
 
 [Build On Windows](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-windows.txt)
 
-[[Build on Linux with Make|developer_build_with_make_linux]]
+[Build On Linux](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-linux.txt)
 
-[[Build on MacOS with Make|developer_build_with_make_macos]]
+[Build On MacOS](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-macos.txt)
