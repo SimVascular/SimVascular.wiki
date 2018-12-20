@@ -5,11 +5,11 @@
 
 # Wiki for Developers
 
-[[Coding Standards|developer_SV_Coding_Standards]]
-
 [[System Requirements|developer_System_Requirements]]
 
 [[Building On SimVascular|developer_building_simvascular]]
+
+[[Coding Standards|developer_SV_Coding_Standards]]
 
 [[SimVascular-MITK Guide|developer_svmitk_guide]]
 
