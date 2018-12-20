@@ -4,4 +4,4 @@
 
 [Build On Linux](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-linux.txt)
 
-[Build On MacOS](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-macos.txt)
+[Build On MacOS](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-macosx.txt)
