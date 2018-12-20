@@ -9,9 +9,7 @@
 
 [[System Requirements|developer_System_Requirements]]
 
-[[Building On Windows|developer_building_simvascular]]
- 
-[[Building On Windows|developer_building_on_windows]]
+[[Building On SimVascular|developer_building_simvascular]]
 
 [[SimVascular-MITK Guide|developer_svmitk_guide]]
 
