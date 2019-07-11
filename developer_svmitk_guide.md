@@ -57,4 +57,12 @@ We may also make more complicated queries using predicates. For example if we wa
 
 ## Displaying data with Renderers and Mappers
 
+Under the hood MITK uses VTK renderers to visualize data. What this means is that if we want the objects we create to be visible in the MITK render windows, we need to a way to create renderable VTK actors from them. MITK provides a mechanism to do this through the concept of *Mappers*.
+
+A Mapper is a class, that contains a pointer to a data node and has methods to create VTK actors based on the object contained in the data node. Similarly the corresponding data node will be given a pointer to its mapper. The MITK render loop has access to all data nodes. At each frame MTIK loops over all the data nodes, gets their mapper and from the mapper gets the VTK actors it needs to pass to the MITK renderer to render the data.
+
+*mapper structure
+
+*typical organization: data class, node class, mapper class
+
 ## Best practices
