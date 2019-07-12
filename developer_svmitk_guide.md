@@ -59,7 +59,7 @@ We may also make more complicated queries using predicates. For example if we wa
 
 Under the hood MITK uses VTK renderers to visualize data. What this means is that if we want the objects we create to be visible in the MITK render windows, we need to a way to create renderable VTK actors from them. MITK provides a mechanism to do this through the concept of *Mappers*.
 
-A Mapper is a class, that contains a pointer to a data node and has methods to create VTK actors based on the object contained in the data node. Similarly the corresponding data node will be given a pointer to its mapper. The MITK render loop has access to all data nodes. At each frame MTIK loops over all the data nodes, gets their mapper and from the mapper gets the VTK actors it needs to pass to the MITK renderer to render the data.
+A Mapper is a class, that contains a pointer to a data node and has methods to create VTK actors based on the object contained in the data node. Similarly the corresponding data node will be given a pointer to its mapper. The MITK render loop has access to all data nodes. At each frame MTIK loops over all the data nodes, gets their mapper and from the mapper gets the VTK actors it needs to pass to the MITK renderer to render the data. You can read more in-depth documentation about the MITK Mapper concept [here](http://docs.mitk.org/2016.03/QVTKRendering.html).
 
 ### Mapper Class Structure
 To work with mappers we first need to create a custom mapper class. This class has to inherit from **mitk::VtkMapper**, MITK's vtk mapper class. It then needs to implement the following methods
@@ -67,7 +67,26 @@ To work with mappers we first need to create a custom mapper class. This class h
 class myCustomMapper : public mitk::VtkMapper
 {
   public:
-    //public stuff
+    class LocalStorage : public mitk::Mapper::BaseLocalStorage
+    {
+    public:
+
+        vtkSmartPointer<vtkAssembly> m_PropAssembly;
+
+        LocalStorage()
+        {
+            m_PropAssembly = vtkSmartPointer<vtkAssembly>::New();
+        }
+
+        ~LocalStorage()
+        {
+        }
+    };
+
+    virtual vtkProp *GetVtkProp(mitk::BaseRenderer *renderer) override;
+
+    mitk::LocalStorageHandler<LocalStorage> m_LSH;
+
 
   protected:
     virtual void GenerateDateForRenderer(mitk::BaseRenderer* renderer) override;
@@ -75,6 +94,9 @@ class myCustomMapper : public mitk::VtkMapper
     //other methods you created
 };
 ```
+* **GenerateDataForRenderer** should generate the vtk actors from the data node data and add it to the local storage prop assembly.
+* **GetVtkProp** should return the actual vtkProp that needs to be rendered.
+
 *typical organization: data class, node class, mapper class
 
 ## Best practices
