@@ -61,8 +61,20 @@ Under the hood MITK uses VTK renderers to visualize data. What this means is tha
 
 A Mapper is a class, that contains a pointer to a data node and has methods to create VTK actors based on the object contained in the data node. Similarly the corresponding data node will be given a pointer to its mapper. The MITK render loop has access to all data nodes. At each frame MTIK loops over all the data nodes, gets their mapper and from the mapper gets the VTK actors it needs to pass to the MITK renderer to render the data.
 
-*mapper structure
+### Mapper Class Structure
+To work with mappers we first need to create a custom mapper class. This class has to inherit from **mitk::VtkMapper**, MITK's vtk mapper class. It then needs to implement the following methods
+```C++
+class myCustomMapper : public mitk::VtkMapper
+{
+  public:
+    //public stuff
 
+  protected:
+    virtual void GenerateDateForRenderer(mitk::BaseRenderer* renderer) override;
+    virtual void ResetMapper(mitk::BaseRenderer* renderer) override;
+    //other methods you created
+};
+```
 *typical organization: data class, node class, mapper class
 
 ## Best practices
