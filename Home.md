@@ -3,6 +3,8 @@
 
 [[Installing SimVascular|user_installation]]
 
+[[Trouble Shooting - Problems Launching Software|user_trouble_shooting_launching_software]]
+
 [[Running SimVascular on Virtual Machines |user_virtual_machines]]
 
 [[FAQ|user_FAQ]]
