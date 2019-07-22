@@ -16,7 +16,7 @@ There are no official binary releases for MESA, but we have had success with the
 
 Install the version built with MSVC on your guest operating system.
 
-Not extensive information on building MESA from scratch can also be found at:
+Note: extensive information on building MESA from scratch can also be found at:
 
 [MESA build information](https://github.com/pal1000/mesa-dist-win)
 
