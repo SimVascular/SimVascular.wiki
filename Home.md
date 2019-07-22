@@ -1,5 +1,9 @@
 # Wiki for Users
+[[System Requirements |user_system_requirements]]
+
 [[Installing SimVascular|user_installation]]
+
+[[Running SimVascular on Virtual Machines |user_virtual_machines]]
 
 [[FAQ|user_FAQ]]
 
