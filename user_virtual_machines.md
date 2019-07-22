@@ -26,9 +26,9 @@ If you now run "OpenGL Extensions Viewer", you will probably see openGL version 
 
 You need to manually override the version numbers with the following:
 
-MESA_GL_VERSION_OVERRIDE=3.2
-MESA_GLES_VERSION_OVERRIDE=3.2
-MESA_GLSL_VERSION_OVERRIDE=150
+    MESA_GL_VERSION_OVERRIDE=3.2
+    MESA_GLES_VERSION_OVERRIDE=3.2
+    MESA_GLSL_VERSION_OVERRIDE=150
 
 You can either edit "sv.bat" at add these values or set these as "System Variables" (i.e. System -> "Advanced system settings" -> "Environment Variables").
 
