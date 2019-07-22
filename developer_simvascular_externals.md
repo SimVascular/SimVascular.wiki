@@ -18,6 +18,7 @@ Standard additional libraries:
 * [[FreeType|https://www.freetype.org]]
 * [[GDCM|http://gdcm.sourceforge.net/wiki/index.php/Main_Page]]
 * [[hdf5|https://www.hdfgroup.org]]
+* [[tinyxml2|https://github.com/leethomason/tinyxml2]]
 
 Optional requirements include:
 
