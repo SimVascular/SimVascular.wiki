@@ -40,6 +40,12 @@ On our test system, we are using the folllowing "Display" settings for VirtualBo
     Enable 3D Acceleration
     Video Memory: 256 MB
 
+## Linux Guest Operating System
+
+Install the mesa-utils package.
+
+% glxinfo | grep "version"
+
 
 
 
