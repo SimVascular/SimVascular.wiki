@@ -13,7 +13,7 @@
 
 [[System Requirements|developer_System_Requirements]]
 
-[[Building On SimVascular|developer_building_simvascular]]
+[[Building SimVascular|developer_building_simvascular]]
 
 [[External Open Source Package Requirements|developer_simvascular_externals]]
 
