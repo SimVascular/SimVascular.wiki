@@ -65,12 +65,12 @@ On CentOS, you must also use the updated toolchain:
    scl enable devtoolset-6 bash
    scl enable rh-git29 bash
 
-%cat /etc/profile.d/enabledevtoolset-6.sh 
-#!/bin/bash
-source scl_source enable devtoolset-6
+    %cat /etc/profile.d/enabledevtoolset-6.sh 
+    #!/bin/bash
+    source scl_source enable devtoolset-6
 
-%cat /etc/profile.d/enablerh-git29.sh 
-source scl_source enable rh-git29
+    %cat /etc/profile.d/enablerh-git29.sh 
+    source scl_source enable rh-git29
 
 You also must also manually override the MESA version numbers:
 
