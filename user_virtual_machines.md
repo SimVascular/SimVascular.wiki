@@ -46,6 +46,33 @@ Install the mesa-utils package.
 
 % glxinfo | grep "version"
 
+### Ubuntu 16 & 18
+
+The versions of MESA shipped with Ubuntu 16 and 18 should are recent enough that SimVascular should launch by default.  You host system will determine whether you can enable 3-D acceleration.
+
+### CentOS 7 / RedHat 7
+
+On CentOS, you must also use the updated toolchain:
+
+   scl enable devtoolset-6 bash
+   scl enable rh-git29 bash
+
+%cat /etc/profile.d/enabledevtoolset-6.sh 
+#!/bin/bash
+source scl_source enable devtoolset-6
+
+%cat /etc/profile.d/enablerh-git29.sh 
+source scl_source enable rh-git29
+
+You also must also manually override the MESA version numbers:
+
+    export MESA_GL_VERSION_OVERRIDE=3.2
+    export MESA_GLES_VERSION_OVERRIDE=3.2
+    export MESA_GLSL_VERSION_OVERRIDE=150
+
+We do this in our ~/.bashrc file.
+
+
 
 
 
