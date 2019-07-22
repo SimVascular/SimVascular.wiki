@@ -72,6 +72,15 @@ You also must also manually override the MESA version numbers:
 
 We do this in our ~/.bashrc file.
 
+# VMWare Fusion 10
+
+
+Some people claim that VMWare Fusion on MacOS supports OpenGL 3.2 for Windows guests, e.g.:
+  
+https://vxlabs.com/2017/11/27/if-you-want-to-run-opengl-3-2-apps-in-a-windows-guest-avoid-parallels-13-and-buy-vmware-fusion-10-instead/
+
+We haven't verified these claims, but the takeaway is to try Fusion instead of Parallels for MacOS hosts. VirtualBox also runs on MacOS so the instructions above (tested on Windows) should work there as well.
+
 
 
 
