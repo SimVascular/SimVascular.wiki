@@ -51,12 +51,13 @@ By default, all externals should be set to be downloaded. To turn on and off cer
 
 ### Building SimVascular’s Externals
 
-If using pre-built binaries isn’t working for your system, you may need to build your own externals.
+If using pre-built binaries isn’t working for your system, you may need to build your own externals.  The source versions of the externals are available through github and on SimVascular’s server.
 
-To do this, toggle off the SVEXTERNALSDOWNLOAD‘External’ variables.
+Note: Building of externals has only been tested on the supported platforms, so there may be difficulties that arise on other platforms.
 
-Building of externals has only been tested on the supported platforms, so there may be difficulties that arrise on other platforms
+You must use make to build the externals.  See the README:
 
-Note that on Mac you will need to obtain MacPorts with additional libraries, while on linux, additional packages will likely have to be installed with the package manager.
+https://github.com/SimVascular/SimVascular/blob/master/Externals/README-build-externals.txt
 
-The source versions of the externals are available through github and on SimVascular’s server.
+
+
