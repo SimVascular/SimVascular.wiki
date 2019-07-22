@@ -52,6 +52,14 @@ The versions of MESA shipped with Ubuntu 16+ should enable you to launch by defa
 
 ### CentOS 7 / RedHat 7
 
+Note: CentOS 7.6 has a serious mouse bug in the kernel (15570):
+
+https://bugs.centos.org/view.php?id=15570
+
+To use CentOS in VirtualBox, we currently use the following kernel patch:
+
+https://people.centos.org/toracat/kernel/7/plus/bug15570new/kernel-3.10.0-957.5.1.bug15570.plus.el7.x86_64.rpm
+
 On CentOS, you must also use the updated toolchain:
 
    scl enable devtoolset-6 bash
