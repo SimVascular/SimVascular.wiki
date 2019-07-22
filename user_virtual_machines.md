@@ -30,9 +30,17 @@ You need to manually override the version numbers with the following:
     MESA_GLES_VERSION_OVERRIDE=3.2
     MESA_GLSL_VERSION_OVERRIDE=150
 
-You can either edit "sv.bat" at add these values or set these as "System Variables" (i.e. System -> "Advanced system settings" -> "Environment Variables").
+You can either edit "sv.bat" at add these values or set these as "System Variables" (i.e. System -> "Advanced system settings" -> "Environment Variables").  We find it easier to set the "system variables".
 
 You should launch "OpenGL Extensions Viewer" again and make sure that your OpenGL versions number match.  You can now launch SimVascular and the GUI will work!
 
- 
+On our test system, we are using the folllowing "Display" settings for VirtualBox:
+
+    Graphics Controller: VMSVGA
+    Enable 3D Acceleration
+    Video Memory: 256 MB
+
+
+
+
 
