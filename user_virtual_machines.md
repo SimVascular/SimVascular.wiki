@@ -5,3 +5,4 @@ SimVascular can be run in virtual machines as long as they support OpenGL 3.2+ o
 To check the version of OpenGL supported by your virtual machine, the easiest tool is:
 
 [OpenGL Extensions Viewer](http://realtech-vr.com/admin/glview)
+
