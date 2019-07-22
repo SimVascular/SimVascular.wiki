@@ -21,3 +21,18 @@ Not extensive information on building MESA from scratch can also be found at:
 [MESA build information](https://github.com/pal1000/mesa-dist-win)
 
 Run the executable and replace the system OpenGL drivers with MESA.  DO NOT DO THIS ON YOUR HOST MACHINE!!  Only do this inside of a guest operating system on a virtual machine!
+
+If you now run "OpenGL Extensions Viewer", you will probably see openGL version 3.3 and shading language version 1.4.  This will NOT work for SimVascular!
+
+You need to manually override the version numbers with the following:
+
+MESA_GL_VERSION_OVERRIDE=3.2
+MESA_GLES_VERSION_OVERRIDE=3.2
+MESA_GLSL_VERSION_OVERRIDE=150
+
+You can either edit "sv.bat" at add these values or set these as "System Variables" (i.e. System -> "Advanced system settings" -> "Environment Variables").
+
+You should launch "OpenGL Extensions Viewer" again and make sure that your OpenGL versions number match.  You can now launch SimVascular and the GUI will work!
+
+ 
+
