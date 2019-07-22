@@ -48,7 +48,7 @@ Install the mesa-utils package.
 
 ### Ubuntu 16 & 18
 
-The versions of MESA shipped with Ubuntu 16 and 18 should are recent enough that SimVascular should launch by default.  You host system will determine whether you can enable 3-D acceleration.
+The versions of MESA shipped with Ubuntu 16+ should enable you to launch by default.  You host system will determine whether you can enable 3-D acceleration.
 
 ### CentOS 7 / RedHat 7
 
