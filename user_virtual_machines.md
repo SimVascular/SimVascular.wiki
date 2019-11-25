@@ -50,17 +50,23 @@ Install the mesa-utils package.
 
 The versions of MESA shipped with Ubuntu 16+ should enable you to launch by default.  You host system will determine whether you can enable 3-D acceleration.
 
+### CentOS 8 / RedHat 8
+
+We have done limited testing on CentOS 8.  On a Windows host, we needed to use the graphics controller VMSVGA to be able to see the mouse pointer.  We've only tested the CentOS 8.0 1905 release.
+
+SimVascular does build and seem to run without needing to update OpenGL options or the toolchain.  If you want to build SV, you do need to install system libs as found in Externals/Make/Prep/2019.06 for centos 8. 
+
 ### CentOS 7 / RedHat 7
 
 Note: CentOS 7.6 has a serious mouse bug in the kernel (15570):
 
 https://bugs.centos.org/view.php?id=15570
 
-To use CentOS in VirtualBox, we currently use the following kernel patch:
+To use CentOS 7 in VirtualBox, we currently use the following kernel patch:
 
 https://people.centos.org/toracat/kernel/7/plus/bug15570new/kernel-3.10.0-957.5.1.bug15570.plus.el7.x86_64.rpm
 
-On CentOS, you must also use the updated toolchain:
+On CentOS 7, you must also use the updated toolchain:
 
    scl enable devtoolset-6 bash
    scl enable rh-git29 bash
