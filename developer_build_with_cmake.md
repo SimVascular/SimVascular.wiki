@@ -67,27 +67,21 @@ The build will proceed in two steps:
 If the build did not error, navigate to the SimVascular build directory and launch the project!
 cd SimVascular-build
 ./mysim -qt
-SimVascular’s Externals
-SimVascular depends directly on 9 major open source libraries:
-1.	Tcl/Tk
-2.	Python
-3.	FreeType
-4.	GDCM
-5.	ITK
-6.	VTK
-7.	MMG
-8.	OpenCASCADE
-9.	MITK
+
+## SimVascular’s Externals
 Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
 If you want to build all of SimVascular, this information is likely unnecessary and go to building it all.
-Downloading SimVascular’s Externals
+
+## Downloading SimVascular’s Externals
 To download the most basic version of the externals, navigate to the externals, create a build directory, and configure:
 cd SimVascularSrc/Externals
 mkdir Build
 cd Build
 ccmake ..
-By default, all externals should be set to be downloaded. To turn on and off certain externals, toggle the SVEXTERNALSENABLE‘External’ variables.
-Building SimVascular’s Externals
+By default, all externals should be set to be downloaded. To turn on and off certain externals, toggle the 
+SVEXTERNALSENABLE‘External’ variables.
+
+## Building SimVascular’s Externals
 If using pre-built binaries isn’t working for your system, you may need to build your own externals.
 To do this, toggle off the SVEXTERNALSDOWNLOAD‘External’ variables.
 Building of externals has only been tested on the supported platforms, so there may be difficulties that arrise on other platforms
