@@ -1,4 +1,7 @@
+[[Wiki for Users|wiki_for_users]]
+
 # Wiki for Users
+
 [[System Requirements |user_system_requirements]]
 
 [[Installing SimVascular|user_installation]]
