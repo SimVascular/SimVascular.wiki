@@ -4,9 +4,8 @@ SimVascular Requires the Following Operating Systems:
 
 ## Versions
 
-Windows 10 64-bit only.
-
-Note: Windows 7 is no longer supported.  32-bit operating systems are no longer officially supported.
+* Windows 10: 64-bit only!  32-bit NOT supported.
+* Windows 7: no longer supported.  
 
 ## Compilers
 * MSVC 2017 (SV externals 2019.06)
