@@ -12,7 +12,7 @@ Only Windows 10 64-bit is supported.
 ## MacOS
 
 ### MacOS 10.13+
-SimVascular is compiled on MacOS 10.11 and should be compatible with newer versions of MacOS.  Only one SimVascular installation in the Applications directory can exist at one time, and it must be named "SimVascular" (i.e. the default) or the application will fail.
+SimVascular is compiled on MacOS 10.13.  Only one SimVascular installation in the Applications directory can exist at one time, and it must be named "SimVascular" (i.e. the default) or the application will fail.
 
 ## Linux
 
