@@ -6,11 +6,10 @@ SimVascular Requires the Following Operating Systems:
 
 Windows 10 64-bit only.
 
-Note: Windows 7 is not officially supported but the code can likely be compiled on this platform.
+Note: Windows 7 is no longer supported.  32-bit operating systems are no longer officially supported.
 
 ## Compilers
-* MSVC 2013 SP 5 (externals 2017.01, 2018.01)
-* MSVC 2015 SP 3 (externals 2018.05)
+* MSVC 2017 (SV externals 2019.06)
 
 # Mac Operating System
 
@@ -18,19 +17,20 @@ Note: Windows 7 is not officially supported but the code can likely be compiled 
 
 The following versions of MacOS are currently supported:
 
-* MacOS 10.10
-* MacOS 10.11
-* MacOS 10.12
+* MacOS 10.15 (not supported yet!)
+* MacOS 10.14
 * MacOS 10.13
 
 # Linux Operating System
 
 ## Versions
 
-* ubuntu 14.04: fully supported.
-* ubuntu 16.04: partially supported.
-* ubuntu 18.04: partially supported. 
-* centos 6: not supported.
+* ubuntu 18.04: supported. 
+* ubuntu 16.04: supported.
+* ubuntu 14.04: no longer supported.
+
+* centos 8: partially supported.
 * centos 7: partially supported.
+* centos 6: not supported.
 
 
