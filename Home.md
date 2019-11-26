@@ -1,6 +1,6 @@
-[[Wiki for Users|wiki_for_users]]
-
 # Wiki for Users
+
+[[Wiki for Users|wiki_for_users]]
 
 [[System Requirements |user_system_requirements]]
 
@@ -13,6 +13,8 @@
 [[FAQ|user_FAQ]]
 
 # Wiki for Developers
+
+[[Wiki for Developers|wiki_for_developers]]
 
 [[System Requirements|developer_System_Requirements]]
 
