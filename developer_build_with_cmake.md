@@ -40,10 +40,10 @@ git clone https://github.com/githubusername/SimVascular.git SimVascularSrc
 
 If you use cmake on the command line (you must install cmake command line tools), enter the source and setup the project:
 
-> cd SimVascularSrc
-> mkdir Build
-> cd Build
-> ccmake ..
+    cd SimVascularSrc
+    mkdir Build
+    cd Build
+    ccmake ..
 
 Configure the project with ‘c’. CMake will run and then error because it needs Qt. Point it to the location of the Qt5Config.cmake file:
 <img src="documentation/compile/imgs/cmakecommandfindqt.png" alt="...">
