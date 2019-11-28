@@ -3,8 +3,8 @@
 ## SimVascular
 
 Building SimVascular can be thought of as building two separate projects:
-* SimVascular’s externals
-* SimVascular itself
+* SimVascular’s external open source code dependencies
+* SimVascular source code
 
 ### Major Sections of Code
 
