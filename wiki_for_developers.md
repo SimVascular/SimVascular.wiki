@@ -12,4 +12,6 @@
 
 [[SimVascular-MITK Guide|developer_svmitk_guide]]
 
+[[SimVascular Windows Registry Entries|developer_Windows_Registry]]
+
 [[Clean Up To-Do List|developer_to do_list_cleanup]]
