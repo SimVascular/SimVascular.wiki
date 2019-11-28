@@ -26,7 +26,7 @@ Note: Ubuntu 19.04 is missing libssl.so.1.0.0 and libcrypto.so.1.0.0 required by
 
 Note: The SV MITK Segmentation plugin does not load on Ubuntu 19.04.
 
-## RedHat 8
+## CentOS 8 / RedHat 8
 
 SimVascular can build and run on CentOS/Redhat 8.
 
