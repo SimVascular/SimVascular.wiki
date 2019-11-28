@@ -6,6 +6,10 @@ Building SimVascular can be thought of as building two separate projects:
 * SimVascular’s externals
 * SimVascular itself
 
+### SimVascular Externals
+
+[[SimVascular Externals|developer_simvascular_externals]]
+
 ### Major Sections of Code
 
 #### SimVascularSrc
@@ -68,26 +72,7 @@ If the build did not error, navigate to the SimVascular build directory and laun
 cd SimVascular-build
 ./mysim -qt
 
-## SimVascular’s Externals
-Building all of these dependencies can take quite a while; thus, pre-built binaries are provided for the supported operating systems.
-If you want to build all of SimVascular, this information is likely unnecessary and go to building it all.
-
-## Downloading SimVascular’s Externals
-To download the most basic version of the externals, navigate to the externals, create a build directory, and configure:
-cd SimVascularSrc/Externals
-mkdir Build
-cd Build
-ccmake ..
-By default, all externals should be set to be downloaded. To turn on and off certain externals, toggle the 
-SVEXTERNALSENABLE‘External’ variables.
-
-## Building SimVascular’s Externals
-If using pre-built binaries isn’t working for your system, you may need to build your own externals.
-To do this, toggle off the SVEXTERNALSDOWNLOAD‘External’ variables.
-Building of externals has only been tested on the supported platforms, so there may be difficulties that arrise on other platforms
-Note that on Mac you will need to obtain MacPorts with additional libraries, while on linux, additional packages will likely have to be installed with the package manager.
-The latest externals source can be downloading frome here.
-Building Standalone SimVascular
+## Building Standalone SimVascular
 If you choose to build SimVascular by itself, you will have to make sure you have all of SimVascular’s dependencies. If you are using your own versions of some of the externals like ITK, VTK, Python, Tcl, MITK, etc., be very careful. A VTK not built with the same version of Python, or an MITK not built with the corresponding versions of ITK, VTK, and Python can cause significant build issues. In addition, different versions of the externals have varying nuances that could cause both build problems and performance problems. This is why the suggested way to build is with the pre-built externals if possible. If not, the next best solution is to build the externals with the default versions of the externals.
 If proceeding, create a build directory and configure the project
 cd SimVascularSrc/Code
