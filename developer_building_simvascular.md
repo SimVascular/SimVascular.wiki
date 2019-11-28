@@ -4,4 +4,3 @@ You can build SimVascular (SV) using one of two build systems: CMake or Make.  T
 
 [[Build with Make|developer_build_with_make]]
 
-[[Building On Windows|developer_building_on_windows]]
