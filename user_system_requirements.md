@@ -16,13 +16,9 @@ Only MacOS 10.13+ is supported.
 
 # Linux System Requirements
 
-## Ubuntu 16.04
-
-The official SimVascular release is built on Ubuntu 16.04.
-
 ## Ubuntu 18.04
 
-The official SimVascular release will run on 18.04.
+The official SimVascular release will run on 18.04.  It will also run under Ubuntu 16.04.  Older versions of Ubuntu (e.g. 14.04) are no longer supported.
 
 ## Ubuntu 19.04
 
@@ -30,17 +26,16 @@ Note: Ubuntu 19.04 is missing libssl.so.1.0.0 and libcrypto.so.1.0.0 required by
 
 Note: The SV MITK Segmentation plugin does not load on Ubuntu 19.04.
 
-## CentOS 6 / RedHat 6
+## RedHat 8
 
-Not supported.
+SimVascular can build and run on CentOS/Redhat 8.
 
 ## CentOS 7 / RedHat 7
 
 SimVascular can build and run on CentOS/RedHat 7 with updated toolchains.
 
-## RedHat 8
+## CentOS 6 / RedHat 6
 
 Not supported.
-
 
 
