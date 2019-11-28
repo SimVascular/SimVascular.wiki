@@ -30,11 +30,11 @@ Follow the setup instructions for Mac, Linux, or Windows.
 
 1. Use git to clone the SimVascular source:
 
-git clone https://github.com/SimVascular/SimVascular.git SimVascularSrc
+    git clone https://github.com/SimVascular/SimVascular.git SimVascularSrc
 
 2. Or fork the project on github, and then clone the forked repository:
 
-git clone https://github.com/githubusername/SimVascular.git SimVascularSrc
+    git clone https://github.com/githubusername/SimVascular.git SimVascularSrc
 
 3. CMake command line
 
