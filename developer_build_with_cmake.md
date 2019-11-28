@@ -6,10 +6,6 @@ Building SimVascular can be thought of as building two separate projects:
 * SimVascular’s externals
 * SimVascular itself
 
-### SimVascular Externals
-
-[[SimVascular Externals|developer_simvascular_externals]]
-
 ### Major Sections of Code
 
 #### SimVascularSrc
@@ -23,6 +19,10 @@ Building SimVascular can be thought of as building two separate projects:
 #### Code
 > --- CMakeLists.txt: 
 > Main CMake file for SimVascular. Very involved and contains options for building/not building certain libraries, shared/static libraries, etc. Many of these options are also not available using the highest level CMake file, so if fine tuning of the SimVascular build is desirec, this is the spot to be.
+
+### SimVascular Externals
+
+[[SimVascular Externals|developer_simvascular_externals]]
 
 ## Building it all
 This is the easiest and most basic way to build SimVascular. If using a supported operating system and compiler, this is likely to work.
