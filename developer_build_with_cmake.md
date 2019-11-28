@@ -61,19 +61,20 @@ Proceed to building the project.
 
 ## Toplevel SimVascular Variables
 Most likely, all these variables should be fine and they should not be changed. These variables indicate what version of the pre-built binaries to download from the simvascular server. You can navigate and see the available pre-buit binaries here.The toplevel variables you can edit correspond to the directory structure.
-> $SV_PLATFORM_DIR -> Platform being used (mac_osx, ubuntu, windows)
-> $SV_PLATFORM_VERSION_DIR -> Platform version #
-> $SV_COMPILER_DIR -> Compiler being used
-> $SV_COMPILER_VERSION_DIR -> Compiler version #
-> $SV_ARCH_DIR -> Architecture (x32, x64)
-> $SV_BUILD_TYPE_DIR -> Compile type (Release, Debug, RelWithDebInfo, MinSizeRel)
+
+    $SV_PLATFORM_DIR -> Platform being used (mac_osx, ubuntu, windows)
+    $SV_PLATFORM_VERSION_DIR -> Platform version #
+    $SV_COMPILER_DIR -> Compiler being used
+    $SV_COMPILER_VERSION_DIR -> Compiler version #
+    $SV_ARCH_DIR -> Architecture (x32, x64)
+    $SV_BUILD_TYPE_DIR -> Compile type (Release, Debug, RelWithDebInfo, MinSizeRel)
 
 Note that changing these variables will only change the versions of the pre-built binaries downloaded. They will not change your physical configuration settings! For example, to actually change the compiler being used, the CMAKECXXCOMPILER variable should be changed.
 
 ## Build the project
 Navigate to the cmake build directory where you just generated the makefiles.
-cd /Users/username/Documents/Software/SimVascularSrc/Build
-make
+     cd /Users/username/Documents/Software/SimVascularSrc/Build
+     make
 
 If the build immediately errors, the system you are using is most likely not supported.
 
@@ -91,14 +92,14 @@ cd SimVascular-build
 If you choose to build SimVascular by itself, you will have to make sure you have all of SimVascular’s dependencies. If you are using your own versions of some of the externals like ITK, VTK, Python, Tcl, MITK, etc., be very careful. A VTK not built with the same version of Python, or an MITK not built with the corresponding versions of ITK, VTK, and Python can cause significant build issues. In addition, different versions of the externals have varying nuances that could cause both build problems and performance problems. This is why the suggested way to build is with the pre-built externals if possible. If not, the next best solution is to build the externals with the default versions of the externals.
 
 If proceeding, create a build directory and configure the project
-> cd SimVascularSrc/Code
-> mkdir Build
-> cd Build
-> ccmake ..
+   cd SimVascularSrc/Code
+   mkdir Build
+   cd Build
+   ccmake ..
 
 You should come across a series of errors in which you need to specify the location of the externals package. For most externals, the location of the Config.cmake file needs to be specified; however, for TCL, PYTHON, MMG, and FREETYPE, the location of the toplevel directory needs to be specified.
+
 Examples of configuration setting can be found in the SimVascular source.
-Running SimVascular
 
 ## Running SimVascular
 To run SimVascular and other executables you need to run the startup script which will set up the environmnet variables and start the executable. These scripts should be run from the top level of the build directory:
