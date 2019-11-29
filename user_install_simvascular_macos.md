@@ -13,8 +13,8 @@ Click [[here|user_download_installers]] for instructions on downloading the SimV
 4.  Launch SimVascular through your Applications folder or Launchpad.
 
 >  SimVascular is not a registered app with Apple so when you open it a warning dialog is displayed stating
-> “SimVascular can’t be opened because it is from an unidentified developer.”. You can then open  
-> SimVascular by going to 'System Preferences>Security & Privacy>General' and click on “Open Anyway”.        
+ “SimVascular can’t be opened because it is from an unidentified developer.”. You can then open  
+SimVascular by going to 'System Preferences>Security & Privacy>General' and click on “Open Anyway”.        
 
 5. Setup SimVascular to run from a terminal. (optional)
 
