@@ -1,7 +1,5 @@
 # Wiki for Developers
 
-[[Wiki for Developers|wiki_for_developers]]
-
 [[System Requirements|developer_System_Requirements]]
 
 [[Building SimVascular|developer_building_simvascular]]
