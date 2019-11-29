@@ -2,7 +2,7 @@
 
 [[SimVascular Software Suite Overview|user_simvascular_software_suite_overview]]
 
-[[SimVascular Software Suite Overview|user_simvascular_software_suite_install]]
+[[SimVascular Software Suite Installation|user_simvascular_software_suite_install]]
 
 [[System Requirements |user_system_requirements]]
 
