@@ -10,7 +10,7 @@ Click [[here|user_download_installers]] for instructions on downloading the SimV
 
 3.  Drag the SimVascular application to the Applications folder:
 
-![Drag and Drop](images/install/macDrag.jpg)
+![Drag and Drop](images/install/macDrag.png)
 
 4.  Launch SimVascular through your Applications folder or Launchpad.
 
