@@ -8,6 +8,10 @@ The SimVascular software suite consists of several stand alone executables and p
 4. **svOneDSolver**: a one-dimensional blood flow simulation solver.
 5. **SimVascular** Plugins (e.g. MeshSim Plugin, Parasolid Plugin, etc.)
 
+# System Requirements
+
+[[System Requirements |user_system_requirements]]
+
 # Installing Software
 
 Supported platforms and installation instructions vary depending on package.  Please consult the installation instructions page:
