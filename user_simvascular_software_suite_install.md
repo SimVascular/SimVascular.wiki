@@ -1,4 +1,4 @@
-# Installing Softwaare
+# Installing Software
 The supported platforms and installation instructions vary depending on which components of the SimVascular Software Suite you are installing.  Please consult the individual installation instructions pages below:
 
 # SimVascular
