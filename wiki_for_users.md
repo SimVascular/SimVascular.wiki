@@ -2,6 +2,8 @@
 
 [[SimVascular Software Suite Overview|user_simvascular_software_suite_overview]]
 
+[[SimVascular Software Suite Overview|user_simvascular_software_suite_install]]
+
 [[System Requirements |user_system_requirements]]
 
 [[Installing SimVascular|user_installation]]
