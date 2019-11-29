@@ -2,6 +2,6 @@
 
 Click [[here|user_download_installers]] for instructions on downloading the SimVascular installer.
 
-# Installi SimVascular
+# Install SimVascular
 
 
