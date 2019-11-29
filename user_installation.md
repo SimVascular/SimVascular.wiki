@@ -7,11 +7,11 @@ Detailed steps:
 
 1. Login to SimTK. If you don’t have a SimTK account you will need to create one.
 
-2. From the SimVascular Download links menu select the installer for your operating system and version.
+2. From the SimVascular **Download links** menu select the installer for your operating system and version.
 
 3. List your intended use for the software and agree to the license agreement.
 
-4. You may also download svSolver and svFSI solvers from this same web page.
+4. You may also download **svSolver** and **svFSI** solvers from this same web page.
 
 Note: SimVascular is not guaranteed to work if installed on operating system versions not listed in the Download links menu.
 
