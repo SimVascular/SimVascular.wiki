@@ -12,4 +12,6 @@ The SimVascular software suite consists of several stand alone executables and p
 
 Supported platforms and installation instructions vary depending on package.  Please consult the installation instructions page:
 
+[[Installation Instructions|user_simvascular_software_suite_install]]
+
 
