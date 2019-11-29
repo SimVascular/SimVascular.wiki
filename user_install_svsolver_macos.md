@@ -4,9 +4,9 @@ Click [[here|user_download_installers]] for instructions on downloading the SimV
 
 # Install svSolver
 
-Double-click on the downloaded installation (.pkg) file.
+1. Double-click on the downloaded installation (.pkg) file.
 
-Follow the instructions.
+2. Follow the instructions.
 
 The solver is installed in /usr/local/sv/svsolver/yyyy-mm-dd
 
