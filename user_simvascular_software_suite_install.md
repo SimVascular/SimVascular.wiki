@@ -16,9 +16,9 @@ The supported platforms and installation instructions vary depending on which co
 [[Install on Linux|user_install_svsolver_linux]]
 
 # svFSI
-[[Windows|user_install_svfsi_windows]]
+[[Unavailable on Windows|user_install_svfsi_windows]]
 
-[[MacOS|user_install_svfsi_macos]]
+[[Unavailable on MacOS|user_install_svfsi_macos]]
 
 [[Install on Linux|user_install_svfsi_linux]]
 
