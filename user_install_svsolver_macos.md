@@ -1,5 +1,8 @@
-# Installing svSolver
-Download the svSolver MacOS installer.
+# [[Download Installer|user_download_installers]]
+
+Click [[here|user_download_installers]] for instructions on downloading the SimVascular installer.
+
+# Install svSolver
 
 Double-click on the downloaded installation (.pkg) file.
 
