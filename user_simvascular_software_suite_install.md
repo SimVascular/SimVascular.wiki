@@ -1,11 +1,27 @@
-The SimVascular software suite consists of several stand alone executables and plugins.  The major components consist of:
+# Installing Softwaare
+The supported platforms and installation instructions vary depending on which components of the SimVascular Software Suite you are installing.  Please consult the individual installation instructions pages below:
 
-1. **SimVascular**: the GUI front-end for anatomic model construction and simulation setup.
-2. **svSolver**: a blood flow solver for rigid wall and CMM simulations.
-3. **svFSI**: a blood flow solver including FSI capabilities.
-4. **svOneDSolver**: a one-dimensional blood flow simulation solver.
-5. **SimVascular** Plugins (e.g. MeshSim Plugin, Parasolid Plugin, etc.)
+# SimVascular
+[[Install on Windows|user_install_simvascular_windows]]
+[[Install on MacOS|user_install_simvascular_macos]]
+[[Install on Linux|user_install_simvascular_linux]]
 
-# Installing Software
+# svSolver
+[[Install on Windows|user_install_svsolver_windows]]
+[[Install on MacOS|user_install_svsolver_macos]]
+[[Install on Linux|user_install_svsolver_linux]]
 
-Supported platforms and installation instructions vary depending on package.  Please consult the installation instructions page:
+# svFSI
+[[Install on Windows|user_install_svfsi_windows]]
+[[Install on MacOS|user_install_svfsi_macos]]
+[[Install on Linux|user_install_svfsi_linux]]
+
+# svOneDSolver
+[[Install on Windows|user_install_svonedsolver_windows]]
+[[Install on MacOS|user_install_svonedsolver_macos]]
+[[Install on Linux|user_install_svonedsolver_linux]]
+
+# SimVascular Plugins
+[[Install on Windows|user_install_svplugins_windows]]
+[[Install on MacOS|user_install_svplugins_macos]]
+[[Install on Linux|user_install_svplugins_linux]]
