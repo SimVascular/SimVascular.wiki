@@ -4,20 +4,20 @@ The Make build relies on each directory of source code containing a "Makefile". 
 
 There are three core platforms for the Make build:
 
-x64_cygwin   -- Windows build using Cygwin
-x64_linux  -- Linux
-x64_macosx  -- MacOS
+ * x64_cygwin   -- Windows build using Cygwin
+ * x64_linux  -- Linux
+ * x64_macosx  -- MacOS
 
 Inside of BuildWithMake, you will see a directory:
 
-MakeHelpers
+BuildWithMake/MakeHelpers
 
 This folder contains three key types of files:
 
-compiler.PLATFORM.mk
-rules.PLATFORM.mk
-wget-externals.PLATFORM.sh
-external_package.PLATFORM.mk
+* compiler.PLATFORM.mk
+* rules.PLATFORM.mk
+* wget-externals.PLATFORM.sh
+* external_package.PLATFORM.mk
 
 The compiler file sets parameters for the compiler and linker.  The rules file handles make rules for various types of dependents.  wget-externals.PLATFORM.sh is used by the travis scripts to pull down pre-built binaries.  An "external_package.PLATFORM.mk" file exists for each major external package (e.g. vtk). 
 
