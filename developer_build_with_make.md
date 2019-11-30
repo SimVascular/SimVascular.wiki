@@ -27,15 +27,15 @@ The Makefile includes a critical file:
 
 BuildWithMake/include.mk
 
-This file specifies the paths to source code, default lib names, SV flags, etc.  This file shows many of the conditional compile options for SV.  You can override these options using one of the following files found under "Overriding Defaults".
+This file specifies the paths to source code, default lib names, SV flags, etc.  This file shows many of the conditional compile options for SV.  You can override these options using one of the following files found under "Overriding Defaults".  Pay attention to where the override files are included in "include.mk".  Since some values are "hardcoded" in include.mk, you must use the override file included after the hardcoded value.  The default cluster for the Make build is Windows, so you will need to override the plaform in "cluster_overrides.mk" if you are building on Linux on MacOS.
 
 # Overriding Defaults
 
 You can override the defaults with:
 
   * cluster_overrides.mk
-  * global_overrides.mk
   * site_overrides.mk
+  * global_overrides.mk
   * pkg_overrides.mk
 
 # SimaVascular Make Build
