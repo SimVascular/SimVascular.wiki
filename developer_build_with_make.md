@@ -21,6 +21,16 @@ This folder contains three key types of files:
 
 The compiler file sets parameters for the compiler and linker.  The rules file handles make rules for various types of dependents.  wget-externals.PLATFORM.sh is used by the travis scripts to pull down pre-built binaries.  An "external_package.PLATFORM.mk" file exists for each major external package (e.g. vtk). 
 
+# BuildWithMake/Makefile
+
+The Makefile includes a critical file:
+
+BuildWithMake/include.mk
+
+This file specifies the paths to source code, default lib names, SV flags, etc.  This file shows many of the conditional compile options for SV.  You can override these options using one of the following files found under "Overriding Defaults".
+
+# Overriding Defaults
+
 You can override the defaults with:
 
   * cluster_overrides.mk
