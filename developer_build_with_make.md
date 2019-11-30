@@ -1,6 +1,38 @@
-# Make build
+# Overview of Make Build
 
-To build on the various platforms, the primary place to build is in the "BuildWithMake" directory.  The details for each platform is included in the README file found in that directory:
+The Make build relies on each directory of source code containing a "Makefile".  These Makefiles are called by the top level build in "BuildWithMake".  
+
+There are three core platforms for the Make build:
+
+x64_cygwin   -- Windows build using Cygwin
+x64_linux  -- Linux
+x64_macosx  -- MacOS
+
+Inside of BuildWithMake, you will see a directory:
+
+MakeHelpers
+
+This folder contains three key types of files:
+
+compiler.PLATFORM.mk
+rules.PLATFORM.mk
+wget-externals.PLATFORM.sh
+external_package.PLATFORM.mk
+
+The compiler file sets parameters for the compiler and linker.  The rules file handles make rules for various types of dependents.  wget-externals.PLATFORM.sh is used by the travis scripts to pull down pre-built binaries.  An "external_package.PLATFORM.mk" file exists for each major external package (e.g. vtk). 
+
+You can override the defaults with:
+
+  * cluster_overrides.mk
+  * global_overrides.mk
+  * site_overrides.mk
+  * pkg_overrides.mk
+
+# SimaVascular Make Build
+
+To build on the various platforms, the primary place to build is in the "BuildWithMake" directory.  
+
+The details for each platform is included in the README file found in that directory:
 
 [Make Build On Windows](https://github.com/SimVascular/SimVascular/blob/master/BuildWithMake/README-build-windows.txt)
 
