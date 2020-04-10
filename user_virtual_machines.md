@@ -58,7 +58,7 @@ SimVascular does build and seem to run without needing to update OpenGL options 
 
 Installing guest extensions may require that you install:
 
-   % yum install -y elfutils-libelf-devel
+    % yum install -y elfutils-libelf-devel
 
 before you try and run the installer.
 
