@@ -56,6 +56,12 @@ We have done limited testing on CentOS 8.  On a Windows host, we needed to use t
 
 SimVascular does build and seem to run without needing to update OpenGL options or the toolchain.  If you want to build SV, you do need to install system libs as found in Externals/Make/Prep/2019.06 for centos 8. 
 
+Installing guest extensions may require that you install:
+
+% yum install -y elfutils-libelf-devel
+
+before you try and run the installer.
+
 ### CentOS 7 / RedHat 7
 
 Note: CentOS 7.6 has a serious mouse bug in the kernel (15570):
