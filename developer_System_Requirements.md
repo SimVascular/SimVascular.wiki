@@ -16,6 +16,7 @@ SimVascular Requires the Following Operating Systems:
 
 The following versions of MacOS are currently supported:
 
+* MacOS 11.2  (unknown support!)
 * MacOS 10.15 (not supported yet!)
 * MacOS 10.14
 * MacOS 10.13
