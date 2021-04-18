@@ -24,11 +24,12 @@ The following versions of MacOS are currently supported:
 
 ## Versions
 
+* ubuntu 20.04: supported.
 * ubuntu 18.04: supported. 
-* ubuntu 16.04: supported.
+* ubuntu 16.04: no longer supported.
 * ubuntu 14.04: no longer supported.
 
-* centos 8: partially supported.
+* centos 8: no longer supported.
 * centos 7: partially supported.
 * centos 6: not supported.
 
