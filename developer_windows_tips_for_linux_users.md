@@ -31,7 +31,10 @@ Under normal conditions, the maximum Windows path is 255 characters (including t
 Cygwin programs automatically map from the virtual file space (i.e. /) into physical space in the Windows file system (e.g. C:\cygwin64).  You can always use the "cygpath" command to map between the two:
 
 `% cygpath -m /`
+
 `% cygpath -u C:/cygwin64`
+
+The most important implication for SimVascular developers is that the Cygwin build tools mostly expect Linux style paths (e.g. /foo/bar), but actual Windows applications either need relative file names (e.g. ../../foo/bar) or full file names (e.g. C:/cygwin64/foo/bar).  You will see conversations between the two path types in the Make build system.  Since SimVascular (even when built using Make) is a pure-Windows application, you must specify paths in Windows format when using the Tcl or Python interface!
 
 
 
