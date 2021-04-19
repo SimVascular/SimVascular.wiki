@@ -26,6 +26,13 @@ Windows seems to encourage users to use spaces in file names.  This is less comm
 
 Under normal conditions, the maximum Windows path is 255 characters (including the name of the file).  Linux is 1024 characters and MacOS exceeds 1024 characters.  This may not sound like a big deal BUT when building code with CMake and/or templates the MSVC compiler can automatically generate file names that exceed the allowable length limit if your path to SimVascular exceeds even a modest length.  If you are using CMake, you should keep the default build directory to less than 15 characters.  The errors you will receive from the compiler are very, very confusing so stick to less than 15 characters to the build directory if you are using CMake!  The Make build will allow longer paths, though it's probably a bad idea to exceed 100 characters to the toplevel directory.
 
+## Windows paths map to Cygwin paths
+
+Cygwin programs automatically map from the virtual file space (i.e. /) into physical space in the Windows file system (e.g. C:\cygwin64).  You can always use the "cygpath" command to map between the two:
+
+`% cygpath -m /`
+`% cygpath -u C:/cygwin64`
+
 
 
 
