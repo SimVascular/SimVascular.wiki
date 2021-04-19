@@ -8,7 +8,7 @@ The default line ending for text files on Linux/MacoS is a "linefeed" (\n).  The
 
 There are numerous text editors that will use linefeeds only, but one of the most popular (and installed if you followed our Cygwin installation instructions) is Emacs.  To edit file "foo" using the Windows version of Emacs, type the following at the Cygwin command prompt:
 
-`emacs-w32 foo &`
+`% emacs-w32 foo &`
 
 If you accidently added carriage returns to a file, you can use the "dos2unix" to strip carriage returns from the file "foo":
 
