@@ -18,6 +18,13 @@ Alternatively, if for some reason you want a file with carriage return line endi
 
 `% unix2dos foo`
 
+# Paths Should Not Contain Spaces!
+
+Windows seems to encourage users to use spaces in file names.  This is less common (but technically supported) on Linux.  Special care must be used when using file names with spaces, so best to avoid directories and/or file names containing spaces when developing or using SimVascular!  An easy work around is to use underscores (e.g. "foo_bar").
+
+# Paths Must be Less than 255 Characters
+
+Under normal conditions, the maximum Windows path is 255 characters (including the name of the file).  Linux is 1024 characters and MacOS exceeds 1024 characters.  This may not sound like a big deal BUT when building code with CMake and/or templates the MSVC compiler can automatically generate file names that exceed the allowable length limit if your path to SimVascular exceeds even a modest length.  If you are using CMake, you should keep the default build directory to less than 15 characters.  The errors you will receive from the compiler are very, very confusing so stick to less than 15 characters to the build directory if you are using CMake!  The Make build will allow longer paths, though it's probably a bad idea to exceed 100 characters to the toplevel directory.
 
 
 
