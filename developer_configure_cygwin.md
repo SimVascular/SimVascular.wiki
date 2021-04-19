@@ -8,7 +8,7 @@ C:\cygwin64
 
 It's also recommended not to work from "My Documents" or "My Downloads".  We recommend keeping all Cygwin related content under C:\cygwin64.  Using Windows Explorer or the cmd prompt, create the directory:
 
-<C:\cygwin64\install>
+`C:\cygwin64\install`
 
 Download the installer found on [www.cygwin.com](http://www.cygwin.com) into C:\cygwin64\install.
 
