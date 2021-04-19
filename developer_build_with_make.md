@@ -38,6 +38,10 @@ You can override the defaults with:
   * global_overrides.mk
   * pkg_overrides.mk
 
+# Cygwin Installation (Windows Only)
+
+To build with Make on Windows, you need to install Cygwin with several packages not included in the basic default install.  See [here|developer_configure_cygwin]. 
+
 # SimaVascular Make Build
 
 To build on the various platforms, the primary place to build is in the "BuildWithMake" directory.  
