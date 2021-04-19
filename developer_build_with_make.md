@@ -40,7 +40,7 @@ You can override the defaults with:
 
 # Cygwin Installation (Windows Only)
 
-To build with Make on Windows, you need to install Cygwin with several packages not included in the basic default install.  See [here|developer_configure_cygwin]. 
+To build with Make on Windows, you need to install Cygwin with several packages not included in the basic default install.  See [[here|developer_configure_cygwin]]. 
 
 # SimaVascular Make Build
 
