@@ -21,7 +21,7 @@ Do (at least) the default install (for all users) using GUI based installer.  Pa
 Open a Cygwin prompt and run the command:
  
 `cd /install
-./setup-x86_64.exe -P make -P wget -P tcl -P zip -P git -P patch -P emacs-w32
+./setup-x86_64.exe -P make -P wget -P tcl -P zip -P git -P patch -P emacs-w32 -P dos2unix
 ` 
 
 ## Step 4
