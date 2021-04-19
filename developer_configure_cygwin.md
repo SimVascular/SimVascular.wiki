@@ -26,6 +26,4 @@ Open a Cygwin prompt and run the command:
 
 ## Step 4
 
-You are all set.  You also need to install the MSVC 2017 compiler and make sure it is properly in your PATH.  See the build instructions for Make builds on Windows for additional information.
-
-
+You are all set.  You also need to install the MSVC 2017 compiler and make sure it is properly in your PATH.  See the build instructions for Make builds on Windows for additional information.  See [[tips for linux users|developer_windows_tips_for_linux_users]] for important information about differences between Windows and Linux/MacOS. 
