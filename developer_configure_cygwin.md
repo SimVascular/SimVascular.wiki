@@ -6,7 +6,7 @@ We highly recommend installing Cygwin into the path:
 
 C:\cygwin64
 
-It's also recommended not to work from "My Documents" or "My Downloads".  Are your preferred installation is to put all Cygwin related content under C:\cygwin64.  Using Windows Explorer or the cmd prompt, create the directory:
+It's also recommended not to work from "My Documents" or "My Downloads".  We recommend keeping all Cygwin related content under C:\cygwin64.  Using Windows Explorer or the cmd prompt, create the directory:
 
 <C:\cygwin64\install>
 
@@ -20,8 +20,9 @@ Do (at least) the default install (for all users) using  Pay attention to the GU
 
 Open a Cygwin prompt and run the command:
  
-`cd /install'
-`./setup-x86_64.exe -P make -P wget -P tcl -P zip -P git -P patch -P emacs-w32` 
+`cd /install
+./setup-x86_64.exe -P make -P wget -P tcl -P zip -P git -P patch -P emacs-w32
+` 
 
 ## Step 4
 
