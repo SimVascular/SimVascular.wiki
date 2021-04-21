@@ -40,8 +40,7 @@ The most important implication for SimVascular developers is that the Cygwin bui
 
 If you need access to the CL compiler from the Cygwin prompt, you can either use the scripts in the BuildWithMake/README-Windows.txt or modify the default C:\cygwin64\Cygwin.bat script to include the call to the MSVC wrapper script:
 
-`  
-@echo off
+`@echo off
 
 call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat"
 
