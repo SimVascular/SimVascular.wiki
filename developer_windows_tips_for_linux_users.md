@@ -36,6 +36,18 @@ Cygwin programs automatically map from the virtual file space (i.e. /) into phys
 
 The most important implication for SimVascular developers is that the Cygwin build tools mostly expect Linux style paths (e.g. /foo/bar), but actual Windows applications either need relative file names (e.g. ../../foo/bar) or full file names (e.g. C:/cygwin64/foo/bar).  You will see conversations between the two path types in the Make build system.  Since SimVascular (even when built using Make) is a pure-Windows application, you must specify paths in Windows format when using the Tcl or Python interface!
 
+# Cygwin launch script to include CL
 
+If you need access to the CL compiler from the Cygwin prompt, you can either use the scripts in the BuildWithMake/README-Windows.txt or modify the default C:\cygwin64\Cygwin.bat script to include the call to the MSVC wrapper script:
+
+`  
+@echo off
+
+call "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat"
+
+setlocal enableextensions
+set TERM=
+cd /d "%~dp0bin" && .\bash --login -i
+`
 
 
