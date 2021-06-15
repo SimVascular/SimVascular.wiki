@@ -30,7 +30,7 @@ The following versions of MacOS are currently supported:
 * ubuntu 16.04: no longer supported.
 * ubuntu 14.04: no longer supported.
 
-* centos 8: no longer supported.
+* centos 8: partially supported.
 * centos 7: partially supported.
 * centos 6: not supported.
 
