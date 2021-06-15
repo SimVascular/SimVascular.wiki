@@ -6,7 +6,8 @@ The SimVascular software suite consists of several stand alone executables and p
 2. **svSolver**: a blood flow solver for rigid wall and CMM simulations.
 3. **svFSI**: a blood flow solver including FSI capabilities.
 4. **svOneDSolver**: a one-dimensional blood flow simulation solver.
-5. **SimVascular** Plugins (e.g. MeshSim Plugin, Parasolid Plugin, etc.)
+5. **svZeroDSolver**: lumped-parameter models of blood flow.
+6. **SimVascular** Plugins (e.g. MeshSim Plugin, Parasolid Plugin, etc.)
 
 # System Requirements
 
