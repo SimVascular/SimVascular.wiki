@@ -24,8 +24,6 @@ The .deb installer will work this platform without modification.  The official S
 
 Older versions of Ubuntu are no longer supported.
 
-Note: The SV MITK Segmentation plugin does not load on Ubuntu 19.04.
-
 ## CentOS 8 / RedHat 8
 
 SimVascular can build and run on CentOS/Redhat 8.
@@ -37,7 +35,6 @@ SimVascular can build and run on CentOS/RedHat 7 with updated toolchains.
 ## CentOS 6 / RedHat 6
 
 Not supported.
-
 
 # Platform Specific Issues
 
