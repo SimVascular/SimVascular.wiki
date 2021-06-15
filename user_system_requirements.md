@@ -16,6 +16,9 @@ Only MacOS 10.13+ is supported.
 
 # Linux System Requirements
 
+## Ubuntu 20.04
+
+
 ## Ubuntu 19.04
 
 Note: Ubuntu 19.04 is missing libssl.so.1.0.0 and libcrypto.so.1.0.0 required by SimVascular.  You must manually copy these files from a Ubuntu 18.04 installation into the "lib" directory for SimVascular.  Users are strongly encouraged NOT to upgrade to 19.04 and use the stable release 18.04 from Ubuntu.
