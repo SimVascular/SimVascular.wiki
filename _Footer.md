@@ -1,1 +1,1 @@
-_(c) 2017-2019 SimVascular Development Team.  See also [[http://www.simvascular.org]]._
+_(c) 2017-2021 SimVascular Development Team.  See also [[http://www.simvascular.org]]._
