@@ -4,7 +4,7 @@ Click [[here|user_download_installers]] for instructions on downloading the SimV
 
 # Install SimVascular
 
-Installing SimVascular on Ubuntu 16.04 and 18.04
+Installing SimVascular on Ubuntu 18.04 & 20.04.
 Download the SimVascular Ubuntu installer from SimTK.
 
 Double-click on the downloaded installation (.deb) file.
